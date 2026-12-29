@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Module Quiz Companion</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 0 auto; padding: 16px; background: #f6f7f9; color: #16181d; }
+    .card { background: #fff; border-radius: 12px; padding: 18px; margin-bottom: 14px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+    .q { margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid #eceef2; }
+    label { display: block; padding: 8px 10px; margin: 6px 0; border: 1px solid #d7dbe2; border-radius: 8px; cursor: pointer; }
+    button { background: #111827; color: #fff; border: 0; padding: 12px 18px; border-radius: 8px; font-size: 16px; cursor: pointer; }
+    .fb { margin-top: 8px; padding: 10px; border-radius: 8px; font-size: 14px; }
+    .ok { background: #eaf7ee; color: #14532d; }
+    .bad { background: #fdecec; color: #7f1d1d; }
+    select { padding: 8px 10px; border-radius: 8px; font-size: 15px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+      <div>
+        <div id="code" style="font-size:13px;font-weight:700;color:#4b5563;"></div>
+        <h1 id="title" style="margin:4px 0 0;font-size:20px;">Loading quiz…</h1>
+      </div>
+      <select id="picker" aria-label="Choose module"></select>
+    </div>
+    <div id="score" style="margin-top:10px;font-weight:700;"></div>
+  </div>
+  <form id="quizForm" class="card"></form>
+  <button id="submitBtn" type="button">Submit Quiz</button>
+
+  <script>
+    let DATA = null;
+    function getModuleId() {
+      const p = new URLSearchParams(location.search);
+      const qm = p.get('m') || p.get('module');
+      if (qm) return qm.toLowerCase();
+      const seg = location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+      if (/^m\d{2}$/.test(seg)) return seg;
+      return 'm01';
+    }
+    function render(mid) {
+      const mod = DATA.modules.find(x => x.module_id === mid) || DATA.modules[0];
+      document.getElementById('code').textContent = `${mod.module_id.toUpperCase()} · ${mod.unit_code}`;
+      document.getElementById('title').textContent = mod.title;
+      document.getElementById('score').textContent = '';
+      const form = document.getElementById('quizForm');
+      form.innerHTML = '';
+      if (!mod.questions.length) {
+        form.innerHTML = '<p>No questions in this module yet. Add them to <code>quizzes.json</code>.</p>';
+        return;
+      }
+      mod.questions.forEach((q, idx) => {
+        const div = document.createElement('div');
+        div.className = 'q';
+        let opts = '';
+        for (const [k, v] of Object.entries(q.options)) {
+          opts += `<label><input type="radio" name="${q.id}" value="${k}"> <strong>${k})</strong> ${v}</label>`;
+        }
+        div.innerHTML = `<div><strong>Q${idx + 1}.</strong> ${q.prompt}</div>${opts}<div class="fb" id="fb_${q.id}" style="display:none;"></div>`;
+        form.appendChild(div);
+      });
+      document.getElementById('submitBtn').onclick = () => {
+        let correct = 0;
+        mod.questions.forEach(q => {
+          const sel = form.querySelector(`input[name="${q.id}"]:checked`);
+          const fb = document.getElementById(`fb_${q.id}`);
+          fb.style.display = 'block';
+          if (!q.answer) {
+            fb.className = 'fb';
+            fb.textContent = 'Answer key pending in quizzes.json.';
+            return;
+          }
+          if (sel && sel.value === q.answer) {
+            correct++;
+            fb.className = 'fb ok';
+            fb.textContent = `Correct (${q.answer}). ${q.rationale}`;
+          } else {
+            fb.className = 'fb bad';
+            fb.textContent = `Answer: ${q.answer}. ${q.rationale}`;
+          }
+        });
+        document.getElementById('score').textContent = `Score: ${correct} / ${mod.questions.length}`;
+      };
+    }
+    fetch('quizzes.json').then(r => r.json()).then(d => {
+      DATA = d;
+      const picker = document.getElementById('picker');
+      d.modules.forEach(m => {
+        const opt = document.createElement('option');
+        opt.value = m.module_id;
+        opt.textContent = `${m.module_id.toUpperCase()} — ${m.unit_code}`;
+        picker.appendChild(opt);
+      });
+      const startId = getModuleId();
+      picker.value = startId;
+      picker.onchange = () => {
+        const url = new URL(location.href);
+        url.searchParams.set('m', picker.value);
+        history.replaceState(null, '', url);
+        render(picker.value);
+      };
+      render(startId);
+    });
+  </script>
+</body>
+</html>
