@@ -69,35 +69,39 @@ function renderQuestion() {
 
   app.innerHTML = `
     <div class="quiz">
-      <p class="quiz-kicker">${escapeHtml(mod.code)} · ${escapeHtml(mod.shortCode)}</p>
-      <p class="unit">Unit ${mod.number}. ${escapeHtml(mod.title)}</p>
-      <div class="q-meta"><span>Question ${n} of ${total}</span><span>${checked ? "Checked" : "Select one answer"}</span></div>
-      <div class="bar"><span style="width:${((checked ? n : n - 1) / total) * 100}%"></span></div>
-      <h2 class="prompt">${escapeHtml(q.prompt)}</h2>
-      <div class="choices">
-        ${["A", "B", "C", "D"]
-          .map((letter) => {
-            let cls = "choice";
-            if (selected === letter) cls += " selected";
-            if (checked) {
-              if (letter === q.correct) cls += " correct";
-              else if (letter === selected) cls += " wrong";
-            }
-            return `<button class="${cls}" data-letter="${letter}" ${checked ? "disabled" : ""}>
-              <span class="dot"></span>
-              <span>${escapeHtml(q.choices[letter])}</span>
-            </button>`;
-          })
-          .join("")}
+      <header class="quiz-top">
+        <p class="quiz-kicker">${escapeHtml(mod.code)} · ${escapeHtml(mod.shortCode)}</p>
+        <p class="unit">Unit ${mod.number}. ${escapeHtml(mod.title)}</p>
+        <div class="q-meta"><span>Question ${n} of ${total}</span><span>${checked ? "Checked" : "Select one answer"}</span></div>
+        <div class="bar"><span style="width:${((checked ? n : n - 1) / total) * 100}%"></span></div>
+      </header>
+      <div class="quiz-body">
+        <h2 class="prompt">${escapeHtml(q.prompt)}</h2>
+        <div class="choices">
+          ${["A", "B", "C", "D"]
+            .map((letter) => {
+              let cls = "choice";
+              if (selected === letter) cls += " selected";
+              if (checked) {
+                if (letter === q.correct) cls += " correct";
+                else if (letter === selected) cls += " wrong";
+              }
+              return `<button class="${cls}" data-letter="${letter}" ${checked ? "disabled" : ""}>
+                <span class="dot"></span>
+                <span>${escapeHtml(q.choices[letter])}</span>
+              </button>`;
+            })
+            .join("")}
+        </div>
+        ${
+          checked
+            ? `<div class="feedback ${selected === q.correct ? "ok" : "bad"}">
+                <strong>${selected === q.correct ? "Correct" : "Incorrect"}</strong>
+                ${escapeHtml(q.why)}
+              </div>`
+            : ""
+        }
       </div>
-      ${
-        checked
-          ? `<div class="feedback ${selected === q.correct ? "ok" : "bad"}">
-              <strong>${selected === q.correct ? "Correct" : "Incorrect"}</strong>
-              ${escapeHtml(q.why)}
-            </div>`
-          : ""
-      }
       <div class="actions">
         <button class="btn" id="next" ${!selected ? "disabled" : ""}>
           ${checked ? (last ? "See results" : "Continue") : "Check answer"}
@@ -150,7 +154,7 @@ function renderResults() {
         <p>Quiz complete</p>
         <div class="big">${score} / ${total}</div>
         <p>Unit ${mod.number}. ${escapeHtml(mod.title)}</p>
-        <div class="actions" style="justify-content:center;margin-top:18px">
+        <div class="actions">
           ${missed.length ? `<button class="btn secondary" id="retry">Retry missed</button>` : ""}
           <button class="btn" id="again">Retake quiz</button>
         </div>
