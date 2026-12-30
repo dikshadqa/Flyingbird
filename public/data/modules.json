@@ -1,0 +1,3618 @@
+{
+  "book": "VETASSESS Fitter (General) — ANZSCO 323211",
+  "subtitle": "Workshop-floor field guide practice quizzes",
+  "modules": [
+    {
+      "id": "u01",
+      "number": 1,
+      "code": "MEM13015",
+      "title": "Work Safely and Effectively in Manufacturing and Engineering",
+      "shortCode": "M01",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is pressing a red E-stop not enough before reaching into a jammed conveyor?",
+          "choices": {
+            "A": "It only cuts the control circuit, not positive power",
+            "B": "It reverses motor rotation",
+            "C": "It drains hydraulic accumulators",
+            "D": "It resets PLC timers"
+          },
+          "correct": "A",
+          "why": "Control relays or resets can restore power without physical isolation."
+        },
+        {
+          "id": 2,
+          "prompt": "After applying your padlock and tag to the main isolator, what is the next verification step?",
+          "choices": {
+            "A": "Remove the guard",
+            "B": "Press local start (try-start test)",
+            "C": "Refill oil",
+            "D": "Call stores"
+          },
+          "correct": "B",
+          "why": "Proves you isolated the actual machine being worked on."
+        },
+        {
+          "id": 3,
+          "prompt": "Two fitters are servicing one press. How should padlocks be arranged?",
+          "choices": {
+            "A": "One lock for both",
+            "B": "Supervisor holds the key",
+            "C": "Multi-lock hasp with each fitter's lock",
+            "D": "Tag only"
+          },
+          "correct": "C",
+          "why": "No single person can accidentally energise while another is inside."
+        },
+        {
+          "id": 4,
+          "prompt": "Why can a pneumatic clamp still snap shut after closing the supply valve?",
+          "choices": {
+            "A": "Static electricity",
+            "B": "Trapped downstream air pressure",
+            "C": "Bearing preload",
+            "D": "Coolant expansion"
+          },
+          "correct": "B",
+          "why": "Lines and cylinders must be bled to 0 kPa."
+        },
+        {
+          "id": 5,
+          "prompt": "When must a coupling or belt guard be bolted back on?",
+          "choices": {
+            "A": "Next shift",
+            "B": "After 10-min run",
+            "C": "Before removing your padlock",
+            "D": "Only for audits"
+          },
+          "correct": "C",
+          "why": "Prevents unguarded 1,450 RPM entanglement during restart."
+        },
+        {
+          "id": 6,
+          "prompt": "What is the safest way to clear sharp swarf off a lathe bed?",
+          "choices": {
+            "A": "Compressed air gun",
+            "B": "Bare hands",
+            "C": "Brush/hook and vacuum after stop",
+            "D": "Rag while spinning"
+          },
+          "correct": "C",
+          "why": "Air drives chips into eyes/skin; rags cause entanglement."
+        },
+        {
+          "id": 7,
+          "prompt": "Which hierarchy control layer is PPE?",
+          "choices": {
+            "A": "Elimination",
+            "B": "Substitution",
+            "C": "Engineering control",
+            "D": "Last line of defence"
+          },
+          "correct": "D",
+          "why": "PPE reduces severity; it does not remove the hazard."
+        },
+        {
+          "id": 8,
+          "prompt": "Before breaking a flange on a 450 kPa coolant line, what must the gauge show?",
+          "choices": {
+            "A": "50 kPa",
+            "B": "0 kPa",
+            "C": "Half line pressure",
+            "D": "Fluctuating needle"
+          },
+          "correct": "B",
+          "why": "Confirms depressurisation so hot fluid cannot spray."
+        },
+        {
+          "id": 9,
+          "prompt": "You spot an oil spill next to a walkway during a job. What do you do?",
+          "choices": {
+            "A": "Leave for cleaners",
+            "B": "Cone it next week",
+            "C": "Contain and clean immediately",
+            "D": "Kick swarf over it"
+          },
+          "correct": "C",
+          "why": "Eliminates immediate slip/fall hazards."
+        },
+        {
+          "id": 10,
+          "prompt": "What must be checked on safety glasses for workshop impact tasks?",
+          "choices": {
+            "A": "Tint darkness",
+            "B": "Impact rating markings",
+            "C": "Frame colour",
+            "D": "Strap length"
+          },
+          "correct": "B",
+          "why": "Ensures lens resistance against high-velocity fragments."
+        }
+      ]
+    },
+    {
+      "id": "u02",
+      "number": 2,
+      "code": "MEM16006",
+      "title": "Organise and Communicate Information",
+      "shortCode": "M02",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Which handover note is safest after draining Gearbox #4 on Friday?",
+          "choices": {
+            "A": "'Check oil'",
+            "B": "'Gearbox #4 DRY; plug in red tray; DO NOT START'",
+            "C": "'Looks okay'",
+            "D": "'Will finish Monday'"
+          },
+          "correct": "B",
+          "why": "States exact condition, part location, and explicit lock/no-start instruction."
+        },
+        {
+          "id": 2,
+          "prompt": "Before machining 12 stainless bushes from a wall print, what comes first?",
+          "choices": {
+            "A": "Polish OD",
+            "B": "Check Rev level & active issue",
+            "C": "Order coolant",
+            "D": "Stamp serials"
+          },
+          "correct": "B",
+          "why": "Prevents machining to a superseded revision."
+        },
+        {
+          "id": 3,
+          "prompt": "Where do material grades, heat treatments, and edge notes usually sit?",
+          "choices": {
+            "A": "Title block & notes",
+            "B": "Packing slip only",
+            "C": "Back of gauge",
+            "D": "Invoice footer"
+          },
+          "correct": "A",
+          "why": "Standardised drawing zones hold critical manufacturing specs."
+        },
+        {
+          "id": 4,
+          "prompt": "In a noisy bay, how should you confirm a verbal dimension?",
+          "choices": {
+            "A": "Nod once",
+            "B": "Repeat value & tolerance back",
+            "C": "Guess & check later",
+            "D": "Text next week"
+          },
+          "correct": "B",
+          "why": "Closed-loop read-back catches hearing/unit errors early."
+        },
+        {
+          "id": 5,
+          "prompt": "What is wrong with logging a repair only as 'fixed machine'?",
+          "choices": {
+            "A": "Too long",
+            "B": "Lacks fault, parts & follow-up",
+            "C": "Uses metric",
+            "D": "Too formal"
+          },
+          "correct": "B",
+          "why": "Breaks reliability trending and repeat-fault root cause analysis."
+        },
+        {
+          "id": 6,
+          "prompt": "Where do you check chemical PPE and first-aid requirements for a new coolant?",
+          "choices": {
+            "A": "Safety Data Sheet (SDS)",
+            "B": "Bearing catalogue",
+            "C": "Timesheet",
+            "D": "Warranty card"
+          },
+          "correct": "A",
+          "why": "SDS defines hazard classes, handling, and exposure response."
+        },
+        {
+          "id": 7,
+          "prompt": "When should a quarantined/scrapped part be marked?",
+          "choices": {
+            "A": "Immediately before leaving bench",
+            "B": "End of month",
+            "C": "After assembly",
+            "D": "Never"
+          },
+          "correct": "A",
+          "why": "Prevents accidental re-use in good stock."
+        },
+        {
+          "id": 8,
+          "prompt": "Which unit mismatch causes severe fitting errors on imported spares?",
+          "choices": {
+            "A": "kg vs g",
+            "B": "mm vs inch",
+            "C": "RPM vs Hz",
+            "D": "°C vs K"
+          },
+          "correct": "B",
+          "why": "Confusing metric and imperial dimensions scraps parts immediately."
+        },
+        {
+          "id": 9,
+          "prompt": "What should accompany a photo in a handover log?",
+          "choices": {
+            "A": "Filters",
+            "B": "Asset ID, timestamp & context",
+            "C": "Music",
+            "D": "Cropped borders"
+          },
+          "correct": "B",
+          "why": "Makes visual evidence traceable to the exact equipment."
+        },
+        {
+          "id": 10,
+          "prompt": "If a drawing conflicts with a verbal instruction, what do you do?",
+          "choices": {
+            "A": "Split the difference",
+            "B": "Stop & clarify with supervisor/engineering",
+            "C": "Ignore print",
+            "D": "Scrap stock"
+          },
+          "correct": "B",
+          "why": "Documented discrepancy resolution protects quality and compliance."
+        }
+      ]
+    },
+    {
+      "id": "u03",
+      "number": 3,
+      "code": "MEM12023",
+      "title": "Perform Engineering Measurements",
+      "shortCode": "M03",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why should you use the ratchet/friction stop on a micrometer thimble?",
+          "choices": {
+            "A": "Faster spinning",
+            "B": "Consistent measuring force",
+            "C": "Locks display",
+            "D": "Cleans spindle"
+          },
+          "correct": "B",
+          "why": "Over-torquing springs the frame and inflates readings."
+        },
+        {
+          "id": 2,
+          "prompt": "What defect do multiple rotated measurements on a journal catch?",
+          "choices": {
+            "A": "Paint colour",
+            "B": "Ovality and taper",
+            "C": "Oil viscosity",
+            "D": "Motor amps"
+          },
+          "correct": "B",
+          "why": "Single-axis checks miss out-of-roundness."
+        },
+        {
+          "id": 3,
+          "prompt": "A digital micrometer is dropped on concrete but still powers on. First step?",
+          "choices": {
+            "A": "Keep measuring",
+            "B": "Tag out & verify calibration/zero",
+            "C": "Hammer anvil",
+            "D": "Tape battery"
+          },
+          "correct": "B",
+          "why": "Internal impact can shift reference without visible cracks."
+        },
+        {
+          "id": 4,
+          "prompt": "Which tool fits a +/-0.01 mm shaft journal tolerance best?",
+          "choices": {
+            "A": "Steel rule",
+            "B": "Calibrated micrometer",
+            "C": "Tape measure",
+            "D": "Feeler blade"
+          },
+          "correct": "B",
+          "why": "Resolution and repeatability match tight bearing fits."
+        },
+        {
+          "id": 5,
+          "prompt": "What happens if swarf sits on the anvil during zeroing?",
+          "choices": {
+            "A": "Auto-corrects",
+            "B": "False zero & wrong parts",
+            "C": "Higher accuracy",
+            "D": "Cooler spindle"
+          },
+          "correct": "B",
+          "why": "Offset zero shifts every subsequent reading."
+        },
+        {
+          "id": 6,
+          "prompt": "What does a dial test indicator (DTI) primarily check on a shaft?",
+          "choices": {
+            "A": "Hardness HRC",
+            "B": "Runout (TIR) & straightness",
+            "C": "Alloy grade",
+            "D": "Flash point"
+          },
+          "correct": "B",
+          "why": "Measures deviation relative to a datum axis."
+        },
+        {
+          "id": 7,
+          "prompt": "Why let a freshly ground part stabilise before final gauging?",
+          "choices": {
+            "A": "Paint dries",
+            "B": "Thermal expansion distorts size",
+            "C": "Rust forms",
+            "D": "Magnets fade"
+          },
+          "correct": "B",
+          "why": "Temperature shifts alter diameters measurably."
+        },
+        {
+          "id": 8,
+          "prompt": "What is a slip (gauge) block used for?",
+          "choices": {
+            "A": "Pry bearings",
+            "B": "Precision reference/calibration check",
+            "C": "Clamp vices",
+            "D": "Wipe oil"
+          },
+          "correct": "B",
+          "why": "Provides traceable reference lengths."
+        },
+        {
+          "id": 9,
+          "prompt": "Rocking calipers across a bore typically produces what error?",
+          "choices": {
+            "A": "Chord/over-reading bias",
+            "B": "Zero drift",
+            "C": "Thread pitch shift",
+            "D": "Unit lock"
+          },
+          "correct": "A",
+          "why": "Off-square alignment fails to capture true diameter."
+        },
+        {
+          "id": 10,
+          "prompt": "Best way to record a critical measurement on a job sheet?",
+          "choices": {
+            "A": "'Good'",
+            "B": "Exact value, units & plane/sketch",
+            "C": "Smiley face",
+            "D": "Blank"
+          },
+          "correct": "B",
+          "why": "Provides auditable proof for assembly and QA."
+        }
+      ]
+    },
+    {
+      "id": "u04",
+      "number": 4,
+      "code": "MEM14006",
+      "title": "Plan Work Activities",
+      "shortCode": "M04",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Before stripping a weeping pump, what is the smartest first planning check?",
+          "choices": {
+            "A": "Start unbolting",
+            "B": "Walk the job & confirm spares in stock",
+            "C": "Repaint baseplate",
+            "D": "Email HR"
+          },
+          "correct": "B",
+          "why": "Prevents leaving a machine torn down waiting on backordered parts."
+        },
+        {
+          "id": 2,
+          "prompt": "What is a 'hold point' in a maintenance work plan?",
+          "choices": {
+            "A": "Coffee break",
+            "B": "Mandatory inspection/sign-off before proceeding",
+            "C": "Wrench storage",
+            "D": "End of shift"
+          },
+          "correct": "B",
+          "why": "Ensures critical checks (alignment/isolation) aren't skipped."
+        },
+        {
+          "id": 3,
+          "prompt": "Why stage special pullers and torque wrenches before isolating?",
+          "choices": {
+            "A": "Cuts dead downtime",
+            "B": "Makes the cart heavy",
+            "C": "Avoids SWMS",
+            "D": "Replaces PPE"
+          },
+          "correct": "A",
+          "why": "Reduces wasted trips and keeps the outage window tight."
+        },
+        {
+          "id": 4,
+          "prompt": "When planning a job next to a live conveyor, who should be notified first?",
+          "choices": {
+            "A": "Reception",
+            "B": "Area supervisor & line operator",
+            "C": "Canteen",
+            "D": "IT helpdesk"
+          },
+          "correct": "B",
+          "why": "Coordinates safe access and prevents unexpected start-ups."
+        },
+        {
+          "id": 5,
+          "prompt": "Which document tells you what bolts, bearings, and seals belong on an asset?",
+          "choices": {
+            "A": "Bill of Materials (BOM)",
+            "B": "Timesheet",
+            "C": "Leave form",
+            "D": "Fire map"
+          },
+          "correct": "A",
+          "why": "BOM lists exact part numbers and quantities for the machine."
+        },
+        {
+          "id": 6,
+          "prompt": "What is the best sequence for a bearing swap?",
+          "choices": {
+            "A": "Guard -> isolate -> pull",
+            "B": "Isolate -> strip -> inspect/measure -> assemble -> align -> guard -> test",
+            "C": "Test -> measure -> isolate",
+            "D": "Assemble -> isolate"
+          },
+          "correct": "B",
+          "why": "Follows safe energy control and quality verification order."
+        },
+        {
+          "id": 7,
+          "prompt": "Why estimate oil drain volume during job planning?",
+          "choices": {
+            "A": "To size the drain pan & prevent spills",
+            "B": "To order coffee",
+            "C": "To check RPM",
+            "D": "To pick gloves"
+          },
+          "correct": "A",
+          "why": "Undersized pans overflow onto the workshop floor."
+        },
+        {
+          "id": 8,
+          "prompt": "If a required crane is unavailable during your window, what do you do?",
+          "choices": {
+            "A": "Lift by hand anyway",
+            "B": "Re-sequence/reschedule safely with supervisor",
+            "C": "Drag with a rope",
+            "D": "Cancel PPE"
+          },
+          "correct": "B",
+          "why": "Never compromise safe lifting to hit an arbitrary schedule."
+        },
+        {
+          "id": 9,
+          "prompt": "What is the benefit of tagging removed parts in labelled trays?",
+          "choices": {
+            "A": "Stops mix-ups during reassembly",
+            "B": "Uses more trays",
+            "C": "Slows fitting",
+            "D": "Hides bolts"
+          },
+          "correct": "A",
+          "why": "Saves hours tracing fastener lengths and shim packs."
+        },
+        {
+          "id": 10,
+          "prompt": "Why verify tool calibration dates during planning?",
+          "choices": {
+            "A": "Ensures measurement accuracy before critical assembly",
+            "B": "Changes battery life",
+            "C": "Looks tidy",
+            "D": "Avoids cleaning"
+          },
+          "correct": "A",
+          "why": "Out-of-date gauges compromise bearing fits and QA sign-off."
+        }
+      ]
+    },
+    {
+      "id": "u05",
+      "number": 5,
+      "code": "MEM11011",
+      "title": "Undertake Manual Handling",
+      "shortCode": "M05",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the best first option when moving a 45 kg motor across the bay?",
+          "choices": {
+            "A": "Bear-hug solo",
+            "B": "Use a trolley or pallet jack",
+            "C": "Kick it along",
+            "D": "Carry on shoulder"
+          },
+          "correct": "B",
+          "why": "Mechanical aids eliminate manual spinal load."
+        },
+        {
+          "id": 2,
+          "prompt": "Which body movement during a lift causes the most lower-back injuries?",
+          "choices": {
+            "A": "Stepping smoothly",
+            "B": "Twisting while holding load away from body",
+            "C": "Bending knees",
+            "D": "Keeping head up"
+          },
+          "correct": "B",
+          "why": "Twisting under levered load spikes shear force on discs."
+        },
+        {
+          "id": 3,
+          "prompt": "Before lifting a painted crate with no weight label, what should you do?",
+          "choices": {
+            "A": "Yank it up",
+            "B": "Gently test-tip to gauge weight & CoG",
+            "C": "Lift overhead",
+            "D": "Stand on edge"
+          },
+          "correct": "B",
+          "why": "Reveals heavy or off-centre contents safely."
+        },
+        {
+          "id": 4,
+          "prompt": "Where should the load sit while walking with it?",
+          "choices": {
+            "A": "Arm's length",
+            "B": "Close to your waist/body",
+            "C": "Above head",
+            "D": "Behind knees"
+          },
+          "correct": "B",
+          "why": "Shortens the lever arm acting on your lower back."
+        },
+        {
+          "id": 5,
+          "prompt": "What must you check on a lifting sling before using it?",
+          "choices": {
+            "A": "Colour match",
+            "B": "WLL tag, inspection date & no cuts/fraying",
+            "C": "Smell",
+            "D": "Length guess"
+          },
+          "correct": "B",
+          "why": "Damaged or unrated slings risk catastrophic load drops."
+        },
+        {
+          "id": 6,
+          "prompt": "During a two-person lift, who calls the lift and lower?",
+          "choices": {
+            "A": "Nobody",
+            "B": "One designated person ('1-2-3 lift')",
+            "C": "Whoever yells loudest",
+            "D": "Crane operator"
+          },
+          "correct": "B",
+          "why": "Synchronised timing prevents sudden shock loads on one worker."
+        },
+        {
+          "id": 7,
+          "prompt": "Why clear air hoses and offcuts before carrying a shaft?",
+          "choices": {
+            "A": "Looks neat",
+            "B": "Prevents trips while sightlines are blocked",
+            "C": "Saves air",
+            "D": "Avoids noise"
+          },
+          "correct": "B",
+          "why": "Stumbling under load multiplies injury severity."
+        },
+        {
+          "id": 8,
+          "prompt": "Which gloves help when shifting oily sheet metal?",
+          "choices": {
+            "A": "Smooth rubber dish gloves",
+            "B": "Cut-resistant grip gloves",
+            "C": "Wool mittens",
+            "D": "No gloves"
+          },
+          "correct": "B",
+          "why": "Protects against sharp burrs and slip drops."
+        },
+        {
+          "id": 9,
+          "prompt": "If a load starts slipping during a solo lift, what is the safest reaction?",
+          "choices": {
+            "A": "Twist violently to catch it",
+            "B": "Let it drop clear of your feet & step back",
+            "C": "Dive under it",
+            "D": "Hook with finger"
+          },
+          "correct": "B",
+          "why": "Trying to save a falling steel part tears tendons and crushes fingers."
+        },
+        {
+          "id": 10,
+          "prompt": "Is there one single legal maximum kg limit for all solo lifts in Australia?",
+          "choices": {
+            "A": "No — risk depends on posture, distance, grip & frequency",
+            "B": "Always 50 kg",
+            "C": "Always 5 kg",
+            "D": "Always 100 kg"
+          },
+          "correct": "A",
+          "why": "WHS uses risk assessment factors, not just a flat weight number."
+        }
+      ]
+    },
+    {
+      "id": "u06",
+      "number": 6,
+      "code": "MSMENV272",
+      "title": "Participate in Environmentally Sustainable Work Practices",
+      "shortCode": "M06",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "A drum of hydraulic oil tips near an open roller door. What comes first?",
+          "choices": {
+            "A": "Hose it outside",
+            "B": "Block the stormwater drain & contain spill",
+            "C": "Sweep into dirt",
+            "D": "Ignore until dry"
+          },
+          "correct": "B",
+          "why": "Stormwater goes straight to local waterways."
+        },
+        {
+          "id": 2,
+          "prompt": "Where do oil- and solvent-soaked rags belong?",
+          "choices": {
+            "A": "General landfill bin",
+            "B": "Closed metal hazardous-waste/fire-safe drum",
+            "C": "Pocket",
+            "D": "Cardboard box"
+          },
+          "correct": "B",
+          "why": "Prevents spontaneous combustion and contamination."
+        },
+        {
+          "id": 3,
+          "prompt": "What is the hidden cost of an unreported compressed-air leak?",
+          "choices": {
+            "A": "Continuous electricity waste & compressor wear",
+            "B": "Cleaner air",
+            "C": "Cooler motors",
+            "D": "Longer hose life"
+          },
+          "correct": "A",
+          "why": "Compressors work hard 24/7 just feeding leaks."
+        },
+        {
+          "id": 4,
+          "prompt": "Why separate stainless/copper swarf from mild steel?",
+          "choices": {
+            "A": "Higher recycling value & cleaner processing",
+            "B": "Looks nicer",
+            "C": "Weighs less",
+            "D": "Prevents rust"
+          },
+          "correct": "A",
+          "why": "Mixed alloys downgrade scrap recovery."
+        },
+        {
+          "id": 5,
+          "prompt": "Where should liquid coolant drums be stored in a workshop?",
+          "choices": {
+            "A": "On a bunded spill pallet",
+            "B": "Right next to drain",
+            "C": "On bare grass",
+            "D": "Under stairs"
+          },
+          "correct": "A",
+          "why": "Bunding holds 110% of the largest container if it leaks."
+        },
+        {
+          "id": 6,
+          "prompt": "Which document gives safe disposal instructions for used solvent?",
+          "choices": {
+            "A": "Safety Data Sheet (SDS)",
+            "B": "Timesheet",
+            "C": "Roster",
+            "D": "Phone list"
+          },
+          "correct": "A",
+          "why": "Section 13 of the SDS covers disposal considerations."
+        },
+        {
+          "id": 7,
+          "prompt": "Leaving solvent degreaser lids open overnight causes what?",
+          "choices": {
+            "A": "Evaporation loss & harmful VOC fumes",
+            "B": "Better cleaning",
+            "C": "Lower cost",
+            "D": "Freezing"
+          },
+          "correct": "A",
+          "why": "Wastes product and degrades workshop air quality."
+        },
+        {
+          "id": 8,
+          "prompt": "Who should you notify if a major chemical spill enters a drain?",
+          "choices": {
+            "A": "Supervisor & site emergency response immediately",
+            "B": "Nobody",
+            "C": "Next shift",
+            "D": "Post online"
+          },
+          "correct": "A",
+          "why": "Triggers rapid containment and legal EPA reporting."
+        },
+        {
+          "id": 9,
+          "prompt": "Simple way to cut energy waste between machining jobs?",
+          "choices": {
+            "A": "Shut off idle air, coolant pumps & lighting",
+            "B": "Run lathe empty",
+            "C": "Leave heater on",
+            "D": "Keep compressor at max"
+          },
+          "correct": "A",
+          "why": "Eliminates idle power draw."
+        },
+        {
+          "id": 10,
+          "prompt": "How do you quickly pinpoint a hissing compressed air fitting?",
+          "choices": {
+            "A": "Soapy water spray bottle",
+            "B": "Lighter flame",
+            "C": "Bare ear inside belt",
+            "D": "Hammer tap"
+          },
+          "correct": "A",
+          "why": "Bubbles safely reveal exact leak spots."
+        }
+      ]
+    },
+    {
+      "id": "u07",
+      "number": 7,
+      "code": "MEM16008",
+      "title": "Interact with Computing Technology",
+      "shortCode": "M07",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Before closing a digital work order, what should you verify first?",
+          "choices": {
+            "A": "Exact Asset ID matches physical machine",
+            "B": "Wallpaper",
+            "C": "Font size",
+            "D": "Wi-Fi colour"
+          },
+          "correct": "A",
+          "why": "Wrong Asset IDs corrupt reliability and PM history."
+        },
+        {
+          "id": 2,
+          "prompt": "Where should you download the latest machine drawing PDF from?",
+          "choices": {
+            "A": "Live controlled company server/CMMS",
+            "B": "Random USB stick",
+            "C": "Old email from 2019",
+            "D": "Personal phone"
+          },
+          "correct": "A",
+          "why": "Guarantees you are using the active revision."
+        },
+        {
+          "id": 3,
+          "prompt": "Why log out of a shared workshop PC after your entry?",
+          "choices": {
+            "A": "Stops others editing/posting under your name",
+            "B": "Saves ink",
+            "C": "Cools monitor",
+            "D": "Speeds lathe"
+          },
+          "correct": "A",
+          "why": "Protects audit trails and account security."
+        },
+        {
+          "id": 4,
+          "prompt": "Why should unknown personal USB drives stay out of CNC/HMI PCs?",
+          "choices": {
+            "A": "Malware risk can shut down production",
+            "B": "Wrong colour",
+            "C": "Too slow",
+            "D": "Melts plastic"
+          },
+          "correct": "A",
+          "why": "Industrial PCs are vulnerable to infected removable media."
+        },
+        {
+          "id": 5,
+          "prompt": "What makes a CMMS close-out note actually useful later?",
+          "choices": {
+            "A": "'Done'",
+            "B": "Fault code, part number, readings & action taken",
+            "C": "'Fixed ok'",
+            "D": "Blank"
+          },
+          "correct": "B",
+          "why": "Enables root-cause tracking across shifts."
+        },
+        {
+          "id": 6,
+          "prompt": "What does a barcode scanner save time and errors on?",
+          "choices": {
+            "A": "Looking up exact asset & spare part IDs",
+            "B": "Checking torque",
+            "C": "Tightening bolts",
+            "D": "Painting"
+          },
+          "correct": "A",
+          "why": "Eliminates typo errors on long part numbers."
+        },
+        {
+          "id": 7,
+          "prompt": "Best habit when saving inspection photos to the shared drive?",
+          "choices": {
+            "A": "'IMG_001.jpg'",
+            "B": "AssetID_Date_Component.jpg in right folder",
+            "C": "Delete after upload",
+            "D": "Save on Desktop"
+          },
+          "correct": "B",
+          "why": "Makes records easy to find during audits."
+        },
+        {
+          "id": 8,
+          "prompt": "If a suspicious phishing email asks for your work password, you should:",
+          "choices": {
+            "A": "Reply with it",
+            "B": "Ignore/report to IT immediately",
+            "C": "Forward to mates",
+            "D": "Click link"
+          },
+          "correct": "B",
+          "why": "Prevents network breaches."
+        },
+        {
+          "id": 9,
+          "prompt": "What do you check on a HMI/SCADA screen after a line trips?",
+          "choices": {
+            "A": "Active alarm code & timestamp",
+            "B": "Screen brightness",
+            "C": "Game menu",
+            "D": "Volume"
+          },
+          "correct": "A",
+          "why": "Pinpoints which sensor or drive tripped first."
+        },
+        {
+          "id": 10,
+          "prompt": "Why keep regular backups of CNC programs and parameters?",
+          "choices": {
+            "A": "Recovers fast if controller battery/card fails",
+            "B": "Makes machine faster",
+            "C": "Replaces coolant",
+            "D": "Saves air"
+          },
+          "correct": "A",
+          "why": "Prevents days of lost production after hardware faults."
+        }
+      ]
+    },
+    {
+      "id": "u08",
+      "number": 8,
+      "code": "MEM17003",
+      "title": "Assist in the Provision of On-the-Job Training",
+      "shortCode": "M08",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What should you cover FIRST before demonstrating a lathe or press task?",
+          "choices": {
+            "A": "Safety hazards, PPE & LOTO",
+            "B": "Tea break time",
+            "C": "Part price",
+            "D": "Shortcuts"
+          },
+          "correct": "A",
+          "why": "Keeps the learner safe before tools move."
+        },
+        {
+          "id": 2,
+          "prompt": "What is the best coaching sequence for a hands-on skill?",
+          "choices": {
+            "A": "Do -> guess -> read",
+            "B": "Explain -> Show -> Supervised Do -> Feedback",
+            "C": "Yell -> leave -> test",
+            "D": "Read only"
+          },
+          "correct": "B",
+          "why": "Builds understanding and muscle memory safely."
+        },
+        {
+          "id": 3,
+          "prompt": "Why explain 'why' you only press on a bearing's inner race?",
+          "choices": {
+            "A": "Prevents brinelling & instant bearing failure",
+            "B": "Takes longer",
+            "C": "Uses less grease",
+            "D": "Looks fancy"
+          },
+          "correct": "A",
+          "why": "Understanding cause prevents expensive repeat mistakes."
+        },
+        {
+          "id": 4,
+          "prompt": "Best way to check if a trainee actually understood instructions?",
+          "choices": {
+            "A": "Ask 'Got it?'",
+            "B": "Have them explain & demonstrate it back",
+            "C": "Walk away",
+            "D": "Assume yes"
+          },
+          "correct": "B",
+          "why": "People nod 'yes' even when confused."
+        },
+        {
+          "id": 5,
+          "prompt": "When should you step in during a supervised task?",
+          "choices": {
+            "A": "Immediately if unsafe or about to damage gear",
+            "B": "After injury",
+            "C": "Next week",
+            "D": "Never"
+          },
+          "correct": "A",
+          "why": "Safety always overrides letting someone learn the hard way."
+        },
+        {
+          "id": 6,
+          "prompt": "Which feedback helps a learner improve fastest?",
+          "choices": {
+            "A": "'Do better'",
+            "B": "Specific praise + one clear correction",
+            "C": "Silent stare",
+            "D": "Sarcasm"
+          },
+          "correct": "B",
+          "why": "Actionable tweaks build confidence and accuracy."
+        },
+        {
+          "id": 7,
+          "prompt": "What is a One-Point Lesson (OPL)?",
+          "choices": {
+            "A": "Single-page visual guide for one key task/check",
+            "B": "200-page manual",
+            "C": "Pay slip",
+            "D": "Roster"
+          },
+          "correct": "A",
+          "why": "Quick, shop-floor friendly standard."
+        },
+        {
+          "id": 8,
+          "prompt": "Who holds final legal sign-off for formal competency if you only assist?",
+          "choices": {
+            "A": "The qualified supervisor/assessor",
+            "B": "Trainee alone",
+            "C": "Canteen",
+            "D": "Visitor"
+          },
+          "correct": "A",
+          "why": "Assisting supports training; formal sign-off stays authorised."
+        },
+        {
+          "id": 9,
+          "prompt": "Why adapt your pace for a brand-new apprentice?",
+          "choices": {
+            "A": "Prevents overwhelm & skipped safety steps",
+            "B": "Wastes time",
+            "C": "Hides tools",
+            "D": "Avoids SOPs"
+          },
+          "correct": "A",
+          "why": "Clear chunks stick far better than speed."
+        },
+        {
+          "id": 10,
+          "prompt": "Why record training progress in a logbook or checklist?",
+          "choices": {
+            "A": "Tracks completed skills & remaining gaps",
+            "B": "Replaces LOTO",
+            "C": "Fixes machines",
+            "D": "Cuts power"
+          },
+          "correct": "A",
+          "why": "Proves who is safe to run which task."
+        }
+      ]
+    },
+    {
+      "id": "u09",
+      "number": 9,
+      "code": "MEM12024",
+      "title": "Perform Computations",
+      "shortCode": "M09",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "How many millimetres are in 2.5 inches?",
+          "choices": {
+            "A": "50.8 mm",
+            "B": "63.5 mm",
+            "C": "25.4 mm",
+            "D": "75.0 mm"
+          },
+          "correct": "B",
+          "why": "2.5 × 25.4 mm/inch = 63.5 mm."
+        },
+        {
+          "id": 2,
+          "prompt": "A shaft drawing says Ø40.00 mm ± 0.05 mm. What is the acceptable range?",
+          "choices": {
+            "A": "39.95 to 40.05 mm",
+            "B": "39.50 to 40.50 mm",
+            "C": "40.00 to 40.10 mm",
+            "D": "39.90 to 40.00 mm"
+          },
+          "correct": "A",
+          "why": "Subtract and add 0.05 mm from nominal."
+        },
+        {
+          "id": 3,
+          "prompt": "How many kPa equal 6 bar?",
+          "choices": {
+            "A": "60 kPa",
+            "B": "600 kPa",
+            "C": "6,000 kPa",
+            "D": "0.6 kPa"
+          },
+          "correct": "B",
+          "why": "1 bar = 100 kPa, so 6 × 100 = 600 kPa."
+        },
+        {
+          "id": 4,
+          "prompt": "A driver pulley (100 mm) spins at 1,400 RPM driving a 200 mm pulley. Driven RPM?",
+          "choices": {
+            "A": "2,800 RPM",
+            "B": "700 RPM",
+            "C": "1,400 RPM",
+            "D": "350 RPM"
+          },
+          "correct": "B",
+          "why": "Larger driven pulley halves speed (100/200 × 1400)."
+        },
+        {
+          "id": 5,
+          "prompt": "What is the diameter of a flange marked R35?",
+          "choices": {
+            "A": "17.5 mm",
+            "B": "35 mm",
+            "C": "70 mm",
+            "D": "105 mm"
+          },
+          "correct": "C",
+          "why": "Diameter = 2 × radius = 70 mm."
+        },
+        {
+          "id": 6,
+          "prompt": "If 4 identical steel shims total 1.2 mm thick, how thick is one shim?",
+          "choices": {
+            "A": "0.30 mm",
+            "B": "0.40 mm",
+            "C": "0.25 mm",
+            "D": "4.80 mm"
+          },
+          "correct": "A",
+          "why": "1.2 ÷ 4 = 0.30 mm."
+        },
+        {
+          "id": 7,
+          "prompt": "A rectangle plate is 200 mm × 150 mm. What is its area in cm²?",
+          "choices": {
+            "A": "300 cm²",
+            "B": "3,000 cm²",
+            "C": "30 cm²",
+            "D": "35 cm²"
+          },
+          "correct": "A",
+          "why": "20 cm × 15 cm = 300 cm²."
+        },
+        {
+          "id": 8,
+          "prompt": "Approximately how many psi equal 1 bar?",
+          "choices": {
+            "A": "1.45 psi",
+            "B": "14.5 psi",
+            "C": "100 psi",
+            "D": "145 psi"
+          },
+          "correct": "B",
+          "why": "1 bar ≈ 14.504 psi."
+        },
+        {
+          "id": 9,
+          "prompt": "8 equally spaced bolt holes around a full circle are separated by what angle?",
+          "choices": {
+            "A": "30°",
+            "B": "45°",
+            "C": "60°",
+            "D": "90°"
+          },
+          "correct": "B",
+          "why": "360° ÷ 8 = 45°."
+        },
+        {
+          "id": 10,
+          "prompt": "What is the best quick defence against a decimal-point error?",
+          "choices": {
+            "A": "Ignore it",
+            "B": "Sanity-check against physical part size",
+            "C": "Round everything to 10",
+            "D": "Guess twice"
+          },
+          "correct": "B",
+          "why": "Catches 10× mistakes instantly before cutting."
+        }
+      ]
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "code": "MEM18001",
+      "title": "Use Hand Tools",
+      "shortCode": "M10",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is a ring spanner or 6-point socket safer than an open-ended spanner on a tight bolt?",
+          "choices": {
+            "A": "More grip surfaces reduce slipping and rounding",
+            "B": "Lighter to carry",
+            "C": "Works on rusty wood",
+            "D": "Replaces torque wrench"
+          },
+          "correct": "A",
+          "why": "Distributes load across flats instead of corners."
+        },
+        {
+          "id": 2,
+          "prompt": "What is the biggest hazard of using a file with no handle?",
+          "choices": {
+            "A": "Slower cutting",
+            "B": "The sharp tang can pierce your palm if it snags",
+            "C": "Dulls the teeth",
+            "D": "Makes steel brittle"
+          },
+          "correct": "B",
+          "why": "Unprotected tangs cause deep puncture wounds."
+        },
+        {
+          "id": 3,
+          "prompt": "Why should you grind off or replace a cold chisel with a 'mushroomed' head?",
+          "choices": {
+            "A": "Better hammer balance",
+            "B": "Hardened steel fragments can splinter off at high speed",
+            "C": "Easier to hold",
+            "D": "Prevents rust"
+          },
+          "correct": "B",
+          "why": "Rolled metal shatters under impact."
+        },
+        {
+          "id": 4,
+          "prompt": "If you have a choice on a stubborn nut, how should you apply force to a spanner?",
+          "choices": {
+            "A": "Pull steadily toward you with braced footing",
+            "B": "Push hard with straight arms",
+            "C": "Hit it with an adjustable wrench",
+            "D": "Stand on it"
+          },
+          "correct": "A",
+          "why": "Reduces knuckle strikes when fasteners break free."
+        },
+        {
+          "id": 5,
+          "prompt": "What protects a machined aluminium shaft when clamping it in a serrated bench vice?",
+          "choices": {
+            "A": "Tightening harder",
+            "B": "Soft jaws (copper, aluminium, or nylon)",
+            "C": "Oiling the teeth",
+            "D": "Wrapping with duct tape"
+          },
+          "correct": "B",
+          "why": "Prevents jaw teeth from gouging soft stock."
+        },
+        {
+          "id": 6,
+          "prompt": "What is wrong with sliding a scaffold pipe ('cheater bar') over a standard spanner?",
+          "choices": {
+            "A": "Overloads jaws/handle beyond design limit, risking sudden snap",
+            "B": "Changes bolt thread",
+            "C": "Saves effort safely",
+            "D": "Cleans rust"
+          },
+          "correct": "A",
+          "why": "Sudden breakage causes severe slips and falls."
+        },
+        {
+          "id": 7,
+          "prompt": "When hacking through thin sheet steel, why pick a fine-tooth hacksaw blade (24–32 TPI)?",
+          "choices": {
+            "A": "Keeps at least 2–3 teeth engaged so it doesn't snag and strip",
+            "B": "Cuts slower on purpose",
+            "C": "Stays colder",
+            "D": "Cheaper to buy"
+          },
+          "correct": "A",
+          "why": "Prevents teeth catching and ripping off."
+        },
+        {
+          "id": 8,
+          "prompt": "Why should you use a dead-blow or brass hammer when seating a hardened shaft?",
+          "choices": {
+            "A": "Prevents denting/mushrooming the shaft end and cuts rebound",
+            "B": "Sparks more",
+            "C": "Lighter tap",
+            "D": "Replaces press"
+          },
+          "correct": "A",
+          "why": "Controlled impulse protects journals and threads."
+        },
+        {
+          "id": 9,
+          "prompt": "Which tool checks whether a filed flange face is 90° to the side?",
+          "choices": {
+            "A": "Engineer's square",
+            "B": "Hacksaw",
+            "C": "Pipe wrench",
+            "D": "Cold chisel"
+          },
+          "correct": "A",
+          "why": "Provides a reference 90° edge against light."
+        },
+        {
+          "id": 10,
+          "prompt": "What is the first thing to inspect on a ball-pein hammer before swinging it?",
+          "choices": {
+            "A": "Head tightness and cracked/splintered handle",
+            "B": "Paint colour",
+            "C": "Brand sticker",
+            "D": "Weight stamp"
+          },
+          "correct": "A",
+          "why": "Loose heads fly off at high velocity."
+        }
+      ]
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "code": "MEM18002",
+      "title": "Use Power Tools / Hand-Held Operations",
+      "shortCode": "M11",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the most critical check on a new grinding or cutting disc before mounting it?",
+          "choices": {
+            "A": "Disc max RPM >= tool RPM, no cracks, and in date",
+            "B": "Brightest colour",
+            "C": "Heaviest weight",
+            "D": "Brand logo"
+          },
+          "correct": "A",
+          "why": "Prevents overspeed disc disintegration."
+        },
+        {
+          "id": 2,
+          "prompt": "Why must you NEVER grind sideways using a thin 1 mm cut-off disc?",
+          "choices": {
+            "A": "Side loading can shatter the disc instantly",
+            "B": "Leaves too smooth a finish",
+            "C": "Slows RPM too much",
+            "D": "Uses more power"
+          },
+          "correct": "A",
+          "why": "Cut-off wheels lack lateral shear strength."
+        },
+        {
+          "id": 3,
+          "prompt": "Before changing a drill bit or grinder disc, what must you always do first?",
+          "choices": {
+            "A": "Unplug power lead or remove battery",
+            "B": "Put tool on floor",
+            "C": "Press lock button only",
+            "D": "Wear thinner gloves"
+          },
+          "correct": "A",
+          "why": "Eliminates accidental trigger/switch activation."
+        },
+        {
+          "id": 4,
+          "prompt": "What does a current electrical test-and-tag label indicate on a workshop power tool?",
+          "choices": {
+            "A": "It has been inspected and tested for electrical safety",
+            "B": "It is brand new",
+            "C": "Its disc is sharp",
+            "D": "It is waterproof"
+          },
+          "correct": "A",
+          "why": "Verifies earth continuity and insulation integrity."
+        },
+        {
+          "id": 5,
+          "prompt": "Where should your body stand relative to a spinning angle-grinder wheel?",
+          "choices": {
+            "A": "Slightly off to the side of the wheel plane",
+            "B": "Directly in line with the sparks",
+            "C": "Leaning over the guard",
+            "D": "Kneeling under the cut"
+          },
+          "correct": "A",
+          "why": "Reduces exposure if the wheel shatters or kicks."
+        },
+        {
+          "id": 6,
+          "prompt": "Why should you use an RCD (safety switch) when running corded tools outdoors or on damp concrete?",
+          "choices": {
+            "A": "Trips power in milliseconds during an earth fault to prevent electrocution",
+            "B": "Boosts voltage",
+            "C": "Keeps tool cool",
+            "D": "Stops discs wearing"
+          },
+          "correct": "A",
+          "why": "Protects against lethal leakage currents."
+        },
+        {
+          "id": 7,
+          "prompt": "When using a hand-held drill on thin stainless steel, what stops the bit grabbing and spinning the part?",
+          "choices": {
+            "A": "Clamping the workpiece securely and easing off pressure at breakthrough",
+            "B": "Holding it between your boots",
+            "C": "Drilling at max force",
+            "D": "Using a loose chuck"
+          },
+          "correct": "A",
+          "why": "Prevents snatching and wrist/hand injury."
+        },
+        {
+          "id": 8,
+          "prompt": "Why should you wait for a grinder disc to stop completely before setting it down?",
+          "choices": {
+            "A": "A spinning disc can kick off the bench and cut you or smash the wheel",
+            "B": "Saves battery",
+            "C": "Keeps sparks bright",
+            "D": "Cools cord"
+          },
+          "correct": "A",
+          "why": "Residual inertia remains hazardous after release."
+        },
+        {
+          "id": 9,
+          "prompt": "Which PPE combination is best practice for heavy angle grinding?",
+          "choices": {
+            "A": "Safety glasses + full face shield + hearing protection + gloves",
+            "B": "Sunglasses only",
+            "C": "Cloth mask only",
+            "D": "Open-toe shoes"
+          },
+          "correct": "A",
+          "why": "Layers eye, face, hearing, and hand protection."
+        },
+        {
+          "id": 10,
+          "prompt": "You spot exposed copper wire on a drill's power lead. What is your next step?",
+          "choices": {
+            "A": "Tag Out of Service immediately and do not use",
+            "B": "Wrap with masking tape",
+            "C": "Keep using with gloves",
+            "D": "Ignore it"
+          },
+          "correct": "A",
+          "why": "Prevents electric shock and short circuits."
+        }
+      ]
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "code": "MEM09002",
+      "title": "Interpret Technical Drawing",
+      "shortCode": "M12",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why should you NEVER measure a printed drawing with a steel rule to find a missing dimension?",
+          "choices": {
+            "A": "Printing/copying scales and distorts the drawing",
+            "B": "Rules scratch the ink",
+            "C": "It is too accurate",
+            "D": "Paper stretches in cold air only"
+          },
+          "correct": "A",
+          "why": "Relies on non-scaled reproduction instead of verified specs."
+        },
+        {
+          "id": 2,
+          "prompt": "Which projection standard is most commonly used on Australian engineering drawings (AS 1100)?",
+          "choices": {
+            "A": "Third-Angle Projection",
+            "B": "Isometric only",
+            "C": "Oblique sketch",
+            "D": "Reverse-Angle"
+          },
+          "correct": "A",
+          "why": "Standard convention in Australia and North America."
+        },
+        {
+          "id": 3,
+          "prompt": "What does a dashed (hidden detail) line represent on an engineering drawing?",
+          "choices": {
+            "A": "Edges or features hidden behind the viewed surface",
+            "B": "Cutting plane",
+            "C": "Weld bead",
+            "D": "Dimension border"
+          },
+          "correct": "A",
+          "why": "Communicates internal/obscured geometry."
+        },
+        {
+          "id": 4,
+          "prompt": "What does the callout M16 × 2.0 indicate?",
+          "choices": {
+            "A": "Metric thread, 16 mm nominal diameter, 2.0 mm pitch",
+            "B": "16 holes 2 mm deep",
+            "C": "16 mm rod × 2 m long",
+            "D": "Mild steel grade 16"
+          },
+          "correct": "A",
+          "why": "Specifies ISO metric thread size and pitch."
+        },
+        {
+          "id": 5,
+          "prompt": "What is the acceptable range for a dimension marked Ø50.00 +0.04 / -0.02 mm?",
+          "choices": {
+            "A": "49.98 mm to 50.04 mm",
+            "B": "49.96 mm to 50.02 mm",
+            "C": "50.02 mm to 50.04 mm",
+            "D": "49.98 mm to 50.02 mm"
+          },
+          "correct": "A",
+          "why": "50.00 - 0.02 = 49.98 mm; 50.00 + 0.04 = 50.04 mm."
+        },
+        {
+          "id": 6,
+          "prompt": "What is the difference between R10 and Ø10 on a drawing?",
+          "choices": {
+            "A": "R10 is a 10 mm radius (20 mm full circle); Ø10 is a 10 mm diameter",
+            "B": "No difference",
+            "C": "R10 means rough finish",
+            "D": "Ø10 means steel rod"
+          },
+          "correct": "A",
+          "why": "Confusing radius and diameter halves or doubles features."
+        },
+        {
+          "id": 7,
+          "prompt": "What does a section view (like SECTION A-A) show you?",
+          "choices": {
+            "A": "An imaginary cut through the part revealing internal geometry",
+            "B": "Packaging instructions",
+            "C": "Shipping weight",
+            "D": "Paint colour"
+          },
+          "correct": "A",
+          "why": "Exposes bores, pockets, and wall thicknesses."
+        },
+        {
+          "id": 8,
+          "prompt": "What does the symbol Ra 1.6 next to a shaft surface indicate?",
+          "choices": {
+            "A": "Maximum average surface roughness of 1.6 micrometres",
+            "B": "Radius 1.6 mm",
+            "C": "Tolerance ±1.6 mm",
+            "D": "1.6 mm chamfer"
+          },
+          "correct": "A",
+          "why": "Defines arithmetic average surface finish."
+        },
+        {
+          "id": 9,
+          "prompt": "Where do you check if a drawing is the latest version before machining?",
+          "choices": {
+            "A": "The Revision (Rev) block in the title block",
+            "B": "Back of the sheet",
+            "C": "Folder colour",
+            "D": "Coffee stain"
+          },
+          "correct": "A",
+          "why": "Prevents working to superseded revisions."
+        },
+        {
+          "id": 10,
+          "prompt": "If a critical dimension is missing or two views contradict each other, what should you do?",
+          "choices": {
+            "A": "Stop and get written clarification from engineering/supervisor",
+            "B": "Guess the average",
+            "C": "Cut it slightly oversize and send it",
+            "D": "Pick whichever view looks cleaner"
+          },
+          "correct": "A",
+          "why": "Protects quality and prevents scrap."
+        }
+      ]
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "code": "MEM12003",
+      "title": "Perform Precision Mechanical Measurement",
+      "shortCode": "M13",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why shouldn't you sign off a Ø35.000 +0.011 / -0.005 mm bearing journal using digital calipers?",
+          "choices": {
+            "A": "Caliper jaw flex and anvil geometry lack repeatability for tight fits",
+            "B": "Calipers only read inches",
+            "C": "Too heavy",
+            "D": "Cannot read steel"
+          },
+          "correct": "A",
+          "why": "Tight interference fits require micrometer/bore-gauge repeatability."
+        },
+        {
+          "id": 2,
+          "prompt": "When rocking a 2-point bore gauge inside a housing, which reading is the true bore diameter?",
+          "choices": {
+            "A": "The minimum (reversal) reading when square to the axis",
+            "B": "The maximum reading",
+            "C": "First touch",
+            "D": "Average of max and edge"
+          },
+          "correct": "A",
+          "why": "Tilted chords read larger than the true diameter."
+        },
+        {
+          "id": 3,
+          "prompt": "What does a 3-point internal micrometer primarily guard against compared to a 2-point gauge?",
+          "choices": {
+            "A": "Lobing/triangular out-of-roundness",
+            "B": "Surface rust",
+            "C": "Thread pitch",
+            "D": "Paint thickness"
+          },
+          "correct": "A",
+          "why": "Three-point contact detects odd-lobe machining errors."
+        },
+        {
+          "id": 4,
+          "prompt": "Before zeroing a 50–75 mm outside micrometer, what reference do you use?",
+          "choices": {
+            "A": "The supplied setting standard/test bar (or slip-gauge stack)",
+            "B": "Closing faces to zero",
+            "C": "Thumb nail",
+            "D": "Steel rule"
+          },
+          "correct": "A",
+          "why": "Non-zero ranges must be referenced to their master standard."
+        },
+        {
+          "id": 5,
+          "prompt": "What does TIR stand for in shaft runout inspection?",
+          "choices": {
+            "A": "Total Indicator Reading",
+            "B": "Thermal Internal Radius",
+            "C": "Torque Input Ratio",
+            "D": "True Index Reference"
+          },
+          "correct": "A",
+          "why": "Full dial sweep across one revolution."
+        },
+        {
+          "id": 6,
+          "prompt": "Two perpendicular readings at the front of a journal differ by 0.03 mm. What defect is present?",
+          "choices": {
+            "A": "Ovality (out-of-roundness)",
+            "B": "Parallelism",
+            "C": "Pitch error",
+            "D": "Hardness drop"
+          },
+          "correct": "A",
+          "why": "Cross-sectional variation at a single axial plane."
+        },
+        {
+          "id": 7,
+          "prompt": "Why wipe a slip-gauge block with a clean cloth and avoid bare-finger handling?",
+          "choices": {
+            "A": "Body heat expands steel and sweat/acids corrode wringing faces",
+            "B": "Makes it lighter",
+            "C": "Changes magnetism",
+            "D": "Lowers cost"
+          },
+          "correct": "A",
+          "why": "Protects metrology reference accuracy and surface finish."
+        },
+        {
+          "id": 8,
+          "prompt": "If a shaft measures 0.02 mm larger at the shoulder than at the free end, what is that?",
+          "choices": {
+            "A": "Taper",
+            "B": "Concentricity",
+            "C": "Backlash",
+            "D": "Endplay"
+          },
+          "correct": "A",
+          "why": "Diameter changes along the axial length."
+        },
+        {
+          "id": 9,
+          "prompt": "Which datum setup checks shaft TIR between centres or on V-blocks?",
+          "choices": {
+            "A": "Dial test indicator mounted on a rigid stand/magnetic base",
+            "B": "Tape measure",
+            "C": "Feeler gauge alone",
+            "D": "Thread gauge"
+          },
+          "correct": "A",
+          "why": "Measures deviation relative to the rotational axis."
+        },
+        {
+          "id": 10,
+          "prompt": "What is the best practice if a precision micrometer reads +0.015 mm on a master bar?",
+          "choices": {
+            "A": "Re-zero/adjust if within spec or tag out for calibration repair",
+            "B": "Subtract in your head forever",
+            "C": "Tap anvil",
+            "D": "Ignore it"
+          },
+          "correct": "A",
+          "why": "Maintains traceable, auditable accuracy."
+        }
+      ]
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "code": "MEM18003",
+      "title": "Use Tools for Precision Work",
+      "shortCode": "M14",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is Prussian blue (engineering blue) used for during precision fitting?",
+          "choices": {
+            "A": "Transferring contact patterns to spot high areas for scraping/fitting",
+            "B": "Rustproofing threads",
+            "C": "Cooling drills",
+            "D": "Lubricating chains"
+          },
+          "correct": "A",
+          "why": "Highlights true high-spot contact on mating faces."
+        },
+        {
+          "id": 2,
+          "prompt": "Why torque bearing-cap bolts in a criss-cross pattern and in stages?",
+          "choices": {
+            "A": "Even clamping load prevents housing distortion and bore pinch",
+            "B": "Saves battery",
+            "C": "Tighter threads",
+            "D": "Faster removal"
+          },
+          "correct": "A",
+          "why": "Preserves roundness of the assembled bore."
+        },
+        {
+          "id": 3,
+          "prompt": "Applying moly grease to threads that were specified 'dry' for a torque value causes what?",
+          "choices": {
+            "A": "Lower friction can over-stretch or snap the bolt at the same torque",
+            "B": "Loosens nut",
+            "C": "No effect",
+            "D": "Lowers clamp load"
+          },
+          "correct": "A",
+          "why": "Torque-tension depends heavily on thread friction."
+        },
+        {
+          "id": 4,
+          "prompt": "When checking flatness with a straightedge and feeler gauges, what does light under the blade show?",
+          "choices": {
+            "A": "Concavity/hollowness or high edges exceeding the gap",
+            "B": "Correct torque",
+            "C": "Hardness",
+            "D": "Thread pitch"
+          },
+          "correct": "A",
+          "why": "Reveals deviations from a true plane."
+        },
+        {
+          "id": 5,
+          "prompt": "Why use a brass drift instead of a hardened steel punch against a shaft shoulder?",
+          "choices": {
+            "A": "Deforms before scoring hardened journals; reduces spalling risk",
+            "B": "Cuts faster",
+            "C": "Magnetic grip",
+            "D": "Lighter weight"
+          },
+          "correct": "A",
+          "why": "Protects critical bearing and seal lands."
+        },
+        {
+          "id": 6,
+          "prompt": "How should you store a precision engineer's square?",
+          "choices": {
+            "A": "Flat or hanging in a dry, protected rack—never buried under heavy spanners",
+            "B": "In coolant bucket",
+            "C": "Standing on blade tip",
+            "D": "Next to grinder"
+          },
+          "correct": "A",
+          "why": "Prevents nicks and angular distortion."
+        },
+        {
+          "id": 7,
+          "prompt": "Before using a click-type torque wrench on a critical joint, what should you confirm?",
+          "choices": {
+            "A": "Calibration due date, drive direction, and set Nm/ft-lb value",
+            "B": "Handle colour",
+            "C": "Cord length",
+            "D": "Grease smell"
+          },
+          "correct": "A",
+          "why": "Ensures accurate, traceable fastener preload."
+        },
+        {
+          "id": 8,
+          "prompt": "What happens if grit embeds in a cast-iron lapping plate?",
+          "choices": {
+            "A": "Scratches workpieces and ruins flatness",
+            "B": "Polishes faster",
+            "C": "Stops wear",
+            "D": "Cools oil"
+          },
+          "correct": "A",
+          "why": "Foreign grit acts as uncontrolled abrasive."
+        },
+        {
+          "id": 9,
+          "prompt": "Which tool removes a tiny raised burr around a tapped hole without enlarging the thread?",
+          "choices": {
+            "A": "Countersink/deburring tool lightly applied at the chamfer",
+            "B": "Cold chisel",
+            "C": "9\" grinder",
+            "D": "Pipe wrench"
+          },
+          "correct": "A",
+          "why": "Cleanly knocks down the lead burr."
+        },
+        {
+          "id": 10,
+          "prompt": "After finishing precision assembly, what should you do to torque wrenches?",
+          "choices": {
+            "A": "Unload/wind back to minimum (if spring-type) and return to case",
+            "B": "Leave locked at max torque",
+            "C": "Wash with high-pressure water",
+            "D": "Drop in drawer"
+          },
+          "correct": "A",
+          "why": "Relieves spring stress and preserves calibration."
+        }
+      ]
+    },
+    {
+      "id": "u15",
+      "number": 15,
+      "code": "MEM05005",
+      "title": "Carry Out Mechanical Cutting",
+      "shortCode": "M15",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "When cutting thin-wall stainless tube on a bandsaw, why choose a finer TPI blade?",
+          "choices": {
+            "A": "Keeps multiple teeth engaged so teeth don't hook and strip",
+            "B": "Cuts hotter",
+            "C": "Uses no coolant",
+            "D": "Wider kerf"
+          },
+          "correct": "A",
+          "why": "Prevents snagging on thin sections."
+        },
+        {
+          "id": 2,
+          "prompt": "What causes a bandsaw blade to drift/wander off a vertical cut line?",
+          "choices": {
+            "A": "Uneven blade tension, worn guides, or excessive feed pressure",
+            "B": "Clean coolant",
+            "C": "Sharp teeth",
+            "D": "Proper vice clamping"
+          },
+          "correct": "A",
+          "why": "Loss of guidance/tension lets the blade deflect."
+        },
+        {
+          "id": 3,
+          "prompt": "Why leave machining allowance when rough-cutting a shaft blank on a cold saw?",
+          "choices": {
+            "A": "Allows lathe/grinder cleanup of saw marks and squareness errors",
+            "B": "Saves steel",
+            "C": "Speeds up paint",
+            "D": "Avoids calipers"
+          },
+          "correct": "A",
+          "why": "Provides stock for finish machining."
+        },
+        {
+          "id": 4,
+          "prompt": "What is the risk of cutting a very short offcut without proper vice/support?",
+          "choices": {
+            "A": "Part can twist, jam the blade, strip teeth, or eject",
+            "B": "Better finish",
+            "C": "Lower amps",
+            "D": "Cooler blade"
+          },
+          "correct": "A",
+          "why": "Unsupported slugs catch in the blade path."
+        },
+        {
+          "id": 5,
+          "prompt": "Why check coolant concentration on a sawing/cutting machine?",
+          "choices": {
+            "A": "Too lean causes rust/wear; too rich causes foaming/gumming",
+            "B": "Changes voltage",
+            "C": "Fixes bent frames",
+            "D": "Sharpens teeth"
+          },
+          "correct": "A",
+          "why": "Maintains lubricity and corrosion protection."
+        },
+        {
+          "id": 6,
+          "prompt": "Before opening a bandsaw guard to clear jammed chips, what must you do?",
+          "choices": {
+            "A": "Isolate/stop machine and wait for full coast-down",
+            "B": "Tap with spanner",
+            "C": "Spray oil in face",
+            "D": "Speed up feed"
+          },
+          "correct": "A",
+          "why": "Prevents contact with moving teeth."
+        },
+        {
+          "id": 7,
+          "prompt": "What does 'kerf' mean in mechanical cutting?",
+          "choices": {
+            "A": "The width of material removed by the cut",
+            "B": "Blade height",
+            "C": "Coolant tank",
+            "D": "Vice jaw"
+          },
+          "correct": "A",
+          "why": "Important when nesting multiple parts."
+        },
+        {
+          "id": 8,
+          "prompt": "If a saw blade has cracked welds or missing tooth segments, what is the action?",
+          "choices": {
+            "A": "Lock/tag out saw or replace blade immediately",
+            "B": "Flip it backward",
+            "C": "Grind remaining teeth",
+            "D": "Ignore if quiet"
+          },
+          "correct": "A",
+          "why": "Fractured blades can snap and whip."
+        },
+        {
+          "id": 9,
+          "prompt": "Why use roller support stands on long bar stock?",
+          "choices": {
+            "A": "Prevents sag, binding, and tipping off the saw bed",
+            "B": "Measures RPM",
+            "C": "Grounds electricity",
+            "D": "Oils the blade"
+          },
+          "correct": "A",
+          "why": "Stabilises overhang weight."
+        },
+        {
+          "id": 10,
+          "prompt": "After sawing, what is the safest way to handle hot freshly cut steel?",
+          "choices": {
+            "A": "Use heat-rated gloves/tongs and check temperature before gauging",
+            "B": "Bare hands",
+            "C": "Cool in drinking water",
+            "D": "Pocket it"
+          },
+          "correct": "A",
+          "why": "Prevents burns and thermal gauge error."
+        }
+      ]
+    },
+    {
+      "id": "u16",
+      "number": 16,
+      "code": "MEM12006",
+      "title": "Mark Off / Out (General Engineering)",
+      "shortCode": "M16",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why mark hole centres from the datum edge rather than chaining hole-to-hole?",
+          "choices": {
+            "A": "Prevents cumulative error across multiple features",
+            "B": "Uses less dye",
+            "C": "Faster punching",
+            "D": "No square needed"
+          },
+          "correct": "A",
+          "why": "Stops small errors compounding."
+        },
+        {
+          "id": 2,
+          "prompt": "What is the purpose of a witness circle scribed around a punched drill centre?",
+          "choices": {
+            "A": "Lets you spot immediately if the drill wanders off-centre",
+            "B": "Increases hardness",
+            "C": "Guides coolant",
+            "D": "Replaces pilot drill"
+          },
+          "correct": "A",
+          "why": "Provides visual drift feedback during drilling."
+        },
+        {
+          "id": 3,
+          "prompt": "Before setting a workpiece on an angle plate for layout, what must you check?",
+          "choices": {
+            "A": "Both the plate and mating part faces are clean and burr-free",
+            "B": "Paint is wet",
+            "C": "Bolt heads are rounded",
+            "D": "Room is dark"
+          },
+          "correct": "A",
+          "why": "Burrs tilt the part and ruin datum accuracy."
+        },
+        {
+          "id": 4,
+          "prompt": "How do you check that a marked rectangular plate is truly square?",
+          "choices": {
+            "A": "Compare both diagonal measurements—equal diagonals mean 90° corners",
+            "B": "Weigh it",
+            "C": "Tap with hammer",
+            "D": "Check thickness"
+          },
+          "correct": "A",
+          "why": "Geometric verification of perpendicularity."
+        },
+        {
+          "id": 5,
+          "prompt": "What is a trammel used for in marking out?",
+          "choices": {
+            "A": "Scribing large arcs, circles, or datum checks beyond divider reach",
+            "B": "Measuring thread pitch",
+            "C": "Torquing nuts",
+            "D": "Cutting sheet"
+          },
+          "correct": "A",
+          "why": "Extends radial layout capacity."
+        },
+        {
+          "id": 6,
+          "prompt": "Why use a light prick/centre punch before drilling on a pedestal drill?",
+          "choices": {
+            "A": "Gives the drill tip a positive starter seat so it doesn't skate",
+            "B": "Hardens the steel",
+            "C": "Cleans chips",
+            "D": "Lowers RPM"
+          },
+          "correct": "A",
+          "why": "Anchors the point at start of cut."
+        },
+        {
+          "id": 7,
+          "prompt": "When using a height gauge on a surface plate, how do you confirm zero?",
+          "choices": {
+            "A": "Zero on the surface plate (or verified reference block) with scriber locked",
+            "B": "Guess at 0 mm",
+            "C": "Touch side edge",
+            "D": "Read from back"
+          },
+          "correct": "A",
+          "why": "Establishes accurate datum reference."
+        },
+        {
+          "id": 8,
+          "prompt": "Why avoid heavy centre-punching on a finished bearing bore or gasket face?",
+          "choices": {
+            "A": "Raises metal and ruins sealing/fit geometry",
+            "B": "Dulls punch",
+            "C": "Changes alloy",
+            "D": "Too quiet"
+          },
+          "correct": "A",
+          "why": "Peened metal creates high spots."
+        },
+        {
+          "id": 9,
+          "prompt": "Which tool holds a cylindrical shaft parallel to a surface plate for centre-line marking?",
+          "choices": {
+            "A": "Matched pair of V-blocks",
+            "B": "G-clamp alone",
+            "C": "Pipe wrench",
+            "D": "Feeler gauge"
+          },
+          "correct": "A",
+          "why": "Maintains coaxial support."
+        },
+        {
+          "id": 10,
+          "prompt": "What should you do if you scribe a wrong line on a plate?",
+          "choices": {
+            "A": "Clearly mark/cross out the error or verify with supervisor—never leave ambiguous lines",
+            "B": "Leave both lines",
+            "C": "Paint over with oil",
+            "D": "Drill anyway"
+          },
+          "correct": "A",
+          "why": "Prevents machining to the wrong line."
+        }
+      ]
+    },
+    {
+      "id": "u17",
+      "number": 17,
+      "code": "MEM18055",
+      "title": "Dismantle, Replace and Assemble Engineering Components",
+      "shortCode": "M17",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Before pulling a coupling hub off a shaft, what should you record?",
+          "choices": {
+            "A": "Axial position/keyway orientation and match-marks",
+            "B": "Paint brand",
+            "C": "Shift roster",
+            "D": "Scrap bin weight"
+          },
+          "correct": "A",
+          "why": "Restores original assembly geometry."
+        },
+        {
+          "id": 2,
+          "prompt": "What does fretting corrosion (reddish-brown powder) on a bearing seat indicate?",
+          "choices": {
+            "A": "Micro-movement/loose fit between mating surfaces",
+            "B": "Correct press fit",
+            "C": "Over-cooling",
+            "D": "Clean grease"
+          },
+          "correct": "A",
+          "why": "Signals fit wear needing inspection/repair."
+        },
+        {
+          "id": 3,
+          "prompt": "Why chase/clean blind tapped holes and blow out debris before reassembly?",
+          "choices": {
+            "A": "Prevents false torque readings and thread seizure",
+            "B": "Saves bolts",
+            "C": "Speeds up painting",
+            "D": "Reduces weight"
+          },
+          "correct": "A",
+          "why": "Stops hydraulic lock and galling."
+        },
+        {
+          "id": 4,
+          "prompt": "When heating a bearing with an induction heater for shaft mounting, what must you watch?",
+          "choices": {
+            "A": "Target temperature (typically ~110°C max for standard bearings) and demagnetise if needed",
+            "B": "Red glow",
+            "C": "Oil boiling over",
+            "D": "Ignoring temp"
+          },
+          "correct": "A",
+          "why": "Overheating anneals steel and ruins hardness."
+        },
+        {
+          "id": 5,
+          "prompt": "What is the purpose of checking shaft endplay/axial float on a gearbox?",
+          "choices": {
+            "A": "Ensures thermal expansion won't bind bearings or gears",
+            "B": "Sets belt tension",
+            "C": "Measures voltage",
+            "D": "Checks paint"
+          },
+          "correct": "A",
+          "why": "Accommodates operating temperature growth."
+        },
+        {
+          "id": 6,
+          "prompt": "If a mechanical seal face is chipped during installation, what should you do?",
+          "choices": {
+            "A": "Replace the seal—lapped faces cannot be 'run in' to seal",
+            "B": "Smear extra RTV",
+            "C": "Flip it around",
+            "D": "Torque harder"
+          },
+          "correct": "A",
+          "why": "Prevents immediate leakage and downtime."
+        },
+        {
+          "id": 7,
+          "prompt": "Why verify coupling alignment after tightening baseplate anchor bolts?",
+          "choices": {
+            "A": "Foot bolts can pull the frame and shift alignment",
+            "B": "Checks paint",
+            "C": "Lowers RPM",
+            "D": "Drains oil"
+          },
+          "correct": "A",
+          "why": "Confirms final soft-foot/bolt-down state."
+        },
+        {
+          "id": 8,
+          "prompt": "Which retaining device requires matching internal/external pliers and groove inspection?",
+          "choices": {
+            "A": "Circlips / snap rings",
+            "B": "Cotter pins only",
+            "C": "Helicoils",
+            "D": "Dowel pins"
+          },
+          "correct": "A",
+          "why": "Worn grooves can eject under thrust."
+        },
+        {
+          "id": 9,
+          "prompt": "Before applying anaerobic threadlocker to a fastener, what prep is required?",
+          "choices": {
+            "A": "Clean oil/grease residue and dry threads per spec",
+            "B": "Soak in coolant",
+            "C": "Leave wet with grease",
+            "D": "Heat to 400°C"
+          },
+          "correct": "A",
+          "why": "Ensures proper chemical cure."
+        },
+        {
+          "id": 10,
+          "prompt": "During initial restart after a rebuild, what should you monitor first?",
+          "choices": {
+            "A": "Abnormal noise, vibration, leaks, and bearing temperature rise",
+            "B": "Radio stations",
+            "C": "Lunch orders",
+            "D": "Floor wax"
+          },
+          "correct": "A",
+          "why": "Catches assembly errors early."
+        }
+      ]
+    },
+    {
+      "id": "u18",
+      "number": 18,
+      "code": "MEM13003",
+      "title": "Work Safely with Industrial Chemicals and Materials",
+      "shortCode": "M18",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Before using an unfamiliar degreaser, which document is your primary authority?",
+          "choices": {
+            "A": "Safety Data Sheet (SDS)",
+            "B": "Invoice",
+            "C": "Bearing chart",
+            "D": "Roster"
+          },
+          "correct": "A",
+          "why": "Defines hazards, PPE, and emergency response."
+        },
+        {
+          "id": 2,
+          "prompt": "Why is decanting industrial solvent into an unlabelled water bottle dangerous?",
+          "choices": {
+            "A": "Severe accidental ingestion/burn risk and regulatory breach",
+            "B": "Bottle melts",
+            "C": "Changes colour",
+            "D": "Slows drying"
+          },
+          "correct": "A",
+          "why": "Eliminates misidentification hazards."
+        },
+        {
+          "id": 3,
+          "prompt": "Why can't one 'chemical glove' work for every workshop fluid?",
+          "choices": {
+            "A": "Different polymers resist/permeate different solvents and acids",
+            "B": "Sizes vary",
+            "C": "Colour fades",
+            "D": "Costs more"
+          },
+          "correct": "A",
+          "why": "Breakthrough times are chemical-specific."
+        },
+        {
+          "id": 4,
+          "prompt": "What is the first action if a chemical splashes into your eyes?",
+          "choices": {
+            "A": "Flush immediately at the eyewash station (typically 15+ min) and seek medical help",
+            "B": "Rub with rag",
+            "C": "Wait for shift end",
+            "D": "Apply grease"
+          },
+          "correct": "A",
+          "why": "Rapid dilution limits ocular damage."
+        },
+        {
+          "id": 5,
+          "prompt": "Where should flammable solvents be stored in a fitting shop?",
+          "choices": {
+            "A": "Approved flammable liquids cabinet away from ignition sources",
+            "B": "Next to welding bay",
+            "C": "Under radiator",
+            "D": "On sunny windowsill"
+          },
+          "correct": "A",
+          "why": "Controls vapour and fire containment."
+        },
+        {
+          "id": 6,
+          "prompt": "Why must you avoid mixing two different cleaning chemicals?",
+          "choices": {
+            "A": "Can generate toxic gases, heat, or violent reactions",
+            "B": "Wastes time",
+            "C": "Makes weaker suds",
+            "D": "Changes label font"
+          },
+          "correct": "A",
+          "why": "Prevents hazardous incompatibility reactions."
+        },
+        {
+          "id": 7,
+          "prompt": "When using volatile adhesives or epoxies in a confined enclosure, what is essential?",
+          "choices": {
+            "A": "Forced/local exhaust ventilation and appropriate RPE if needed",
+            "B": "Turning off lights",
+            "C": "Wearing wool socks",
+            "D": "Closing doors"
+          },
+          "correct": "A",
+          "why": "Reduces vapour concentration below exposure limits."
+        },
+        {
+          "id": 8,
+          "prompt": "What does a chemical 'incompatible materials' warning on an SDS tell you?",
+          "choices": {
+            "A": "Substances that must be kept separated in storage and use",
+            "B": "Wrong brand",
+            "C": "Expired stock",
+            "D": "Low viscosity"
+          },
+          "correct": "A",
+          "why": "Prevents unintended reactions."
+        },
+        {
+          "id": 9,
+          "prompt": "Which PPE upgrades standard safety glasses when pouring corrosive liquids?",
+          "choices": {
+            "A": "Chemical splash goggles and/or full face shield",
+            "B": "Tinted sunnies",
+            "C": "Dust mask",
+            "D": "Earplugs"
+          },
+          "correct": "A",
+          "why": "Protects against wrap-around splashes."
+        },
+        {
+          "id": 10,
+          "prompt": "After handling hazardous materials, what must you do before eating or smoking?",
+          "choices": {
+            "A": "Remove contaminated PPE and wash hands thoroughly",
+            "B": "Wipe on jeans",
+            "C": "Rinse fingertips only",
+            "D": "Use air gun"
+          },
+          "correct": "A",
+          "why": "Prevents ingestion and cross-contamination."
+        }
+      ]
+    },
+    {
+      "id": "u19",
+      "number": 19,
+      "code": "MEM18010",
+      "title": "Perform Equipment Condition Monitoring and Recording",
+      "shortCode": "M19",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why must vibration route readings be taken at the exact same marked location each time?",
+          "choices": {
+            "A": "Structural stiffness varies; moving the point invalidates trend comparison",
+            "B": "Saves paint",
+            "C": "Lowers RPM",
+            "D": "Charges battery"
+          },
+          "correct": "A",
+          "why": "Repeatable mounting enables valid trending."
+        },
+        {
+          "id": 2,
+          "prompt": "What is a common cause of a false high vibration reading on a pump?",
+          "choices": {
+            "A": "Mounting the sensor on a loose guard or painted/flaky surface",
+            "B": "Proper alignment",
+            "C": "Fresh oil",
+            "D": "Steady load"
+          },
+          "correct": "A",
+          "why": "Local resonance distorts measurements."
+        },
+        {
+          "id": 3,
+          "prompt": "What does a steady rise in bearing housing temperature alongside higher ultrasonic noise suggest?",
+          "choices": {
+            "A": "Developing lubrication starvation or rolling-element damage",
+            "B": "Normal break-in",
+            "C": "Lower humidity",
+            "D": "Clean filter"
+          },
+          "correct": "A",
+          "why": "Indicates increasing friction/wear."
+        },
+        {
+          "id": 4,
+          "prompt": "When shooting a shiny machined shaft with an IR thermometer, what error occurs?",
+          "choices": {
+            "A": "Low emissivity reflects ambient heat, giving a false low reading",
+            "B": "Reads too high always",
+            "C": "Measures RPM",
+            "D": "No error"
+          },
+          "correct": "A",
+          "why": "Surface emissivity affects IR accuracy."
+        },
+        {
+          "id": 5,
+          "prompt": "Why record operating load/speed alongside a condition-monitoring reading?",
+          "choices": {
+            "A": "Higher load/RPM naturally shifts vibration and heat baselines",
+            "B": "Fills columns",
+            "C": "Replaces LOTO",
+            "D": "Sets tax rate"
+          },
+          "correct": "A",
+          "why": "Contextualises severity thresholds."
+        },
+        {
+          "id": 6,
+          "prompt": "What does milky/cloudy oil in a gearbox sight glass typically warn of?",
+          "choices": {
+            "A": "Water contamination/emulsification",
+            "B": "Over-cooling",
+            "C": "High voltage",
+            "D": "Exact viscosity"
+          },
+          "correct": "A",
+          "why": "Accelerates corrosion and film breakdown."
+        },
+        {
+          "id": 7,
+          "prompt": "If a route reading crosses an 'Amber (Alert)' threshold, what is the standard response?",
+          "choices": {
+            "A": "Verify reading, increase monitoring frequency, and plan corrective work",
+            "B": "Ignore until fire",
+            "C": "Hammer housing",
+            "D": "Delete log"
+          },
+          "correct": "A",
+          "why": "Prevents unplanned downtime."
+        },
+        {
+          "id": 8,
+          "prompt": "What is the main advantage of oil wear-particle analysis over a quick temperature check?",
+          "choices": {
+            "A": "Identifies alloy source (bronze, steel, babbitt) before catastrophic seizure",
+            "B": "Faster than sight glass",
+            "C": "Removes water",
+            "D": "Aligns couplings"
+          },
+          "correct": "A",
+          "why": "Pinpoints which component is shedding."
+        },
+        {
+          "id": 9,
+          "prompt": "Before taking ultrasonic or IR checks near a live drive, what must you maintain?",
+          "choices": {
+            "A": "Safe clearance, intact guarding, and required PPE",
+            "B": "Loose rags",
+            "C": "Bypassed interlocks",
+            "D": "Open panels"
+          },
+          "correct": "A",
+          "why": "CBM does not justify bypassing safety controls."
+        },
+        {
+          "id": 10,
+          "prompt": "What makes a CBM log useful to the next reliability engineer?",
+          "choices": {
+            "A": "Asset ID, date/time, point ID, exact units, operating state, and notes",
+            "B": "'Looks good'",
+            "C": "Unlabelled photo",
+            "D": "Memory only"
+          },
+          "correct": "A",
+          "why": "Creates an auditable diagnostic record."
+        }
+      ]
+    },
+    {
+      "id": "u20",
+      "number": 20,
+      "code": "MEM07005",
+      "title": "Perform General Machining",
+      "shortCode": "M20",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why must you remove a chuck key immediately after tightening or loosening a lathe chuck?",
+          "choices": {
+            "A": "Centrifugal force can eject it as a lethal projectile on start-up",
+            "B": "Dulls the key teeth",
+            "C": "Lowers spindle RPM",
+            "D": "Contaminates coolant"
+          },
+          "correct": "A",
+          "why": "Eliminates high-velocity projectile hazard."
+        },
+        {
+          "id": 2,
+          "prompt": "What is the primary cause of chatter when boring an internal hole on a lathe?",
+          "choices": {
+            "A": "Excessive boring-bar overhang or insufficient rigidity",
+            "B": "Clean cutting oil",
+            "C": "Low feed rate",
+            "D": "Sharp nose radius"
+          },
+          "correct": "A",
+          "why": "Deflection drives regenerative chatter."
+        },
+        {
+          "id": 3,
+          "prompt": "Why use a centre drill before deep twist drilling in a lathe tailstock or drill press?",
+          "choices": {
+            "A": "Starts a rigid conical seat so the drill doesn't wander",
+            "B": "Hardens the bore",
+            "C": "Removes burrs on OD",
+            "D": "Replaces coolant"
+          },
+          "correct": "A",
+          "why": "Prevents initial drill skate."
+        },
+        {
+          "id": 4,
+          "prompt": "When machining 316 stainless steel, what happens if you feed too lightly or rub with a dull insert?",
+          "choices": {
+            "A": "Rapid work-hardening makes the surface glass-hard and ruins subsequent cuts",
+            "B": "Self-polishes to mirror finish",
+            "C": "Lowers torque",
+            "D": "Stops chip formation"
+          },
+          "correct": "A",
+          "why": "Cut beneath the work-hardened layer."
+        },
+        {
+          "id": 5,
+          "prompt": "Before unclamping a part from a milling vice to check a critical feature, what is good practice?",
+          "choices": {
+            "A": "Verify all accessible dimensions first—re-clamping rarely restores exact alignment",
+            "B": "Blow with high-pressure air only",
+            "C": "Oil the vice screw",
+            "D": "Remove parallels"
+          },
+          "correct": "A",
+          "why": "Preserves datum repeatability."
+        },
+        {
+          "id": 6,
+          "prompt": "What is the safest way to clear long, stringy steel turnings from a lathe?",
+          "choices": {
+            "A": "Stop the spindle and use a swarf hook/rake with PPE",
+            "B": "Grab with a shop rag",
+            "C": "Use bare gloved fingers",
+            "D": "Reverse chuck briefly"
+          },
+          "correct": "A",
+          "why": "Prevents entanglement and lacerations."
+        },
+        {
+          "id": 7,
+          "prompt": "On a 4-jaw independent chuck, what is the purpose of a DTI mounted to the bed/cross-slide?",
+          "choices": {
+            "A": "Clocking work concentric (or to a specified eccentric offset) with minimal TIR",
+            "B": "Measuring thread pitch",
+            "C": "Setting coolant flow",
+            "D": "Locking the saddle"
+          },
+          "correct": "A",
+          "why": "Verifies true rotational axis."
+        },
+        {
+          "id": 8,
+          "prompt": "Why place a packing block of equal height under the rear of a milling strap clamp?",
+          "choices": {
+            "A": "Keeps the clamp parallel so clamping force stays vertical and doesn't slip off the step",
+            "B": "Saves bolt threads",
+            "C": "Increases spindle speed",
+            "D": "Grounds the table"
+          },
+          "correct": "A",
+          "why": "Maximises clamping stability."
+        },
+        {
+          "id": 9,
+          "prompt": "When parting off on a centre lathe, why keep the tool square to the axis and coolant steady?",
+          "choices": {
+            "A": "Prevents binding, insert fracture, and work pull-out",
+            "B": "Makes wider kerf",
+            "C": "Speeds up tailstock",
+            "D": "Eliminates chamfer"
+          },
+          "correct": "A",
+          "why": "Controls radial/axial cutting forces."
+        },
+        {
+          "id": 10,
+          "prompt": "After finishing a machining task, what should you do to the machine and work area?",
+          "choices": {
+            "A": "Stop/isolate if required, brush/vacuum swarf, oil bare ways if specified, and log handover notes",
+            "B": "Leave chips for next shift",
+            "C": "Leave chuck key in",
+            "D": "Shut off lube pump permanently"
+          },
+          "correct": "A",
+          "why": "Protects machine accuracy and next shift."
+        }
+      ]
+    },
+    {
+      "id": "u21",
+      "number": 21,
+      "code": "MEM07006",
+      "title": "Perform Lathe Operations",
+      "shortCode": "M21",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What happens on a centre lathe if the cutting tool edge is set noticeably below spindle centre height?",
+          "choices": {
+            "A": "Increased rubbing, chatter, poor finish, and higher risk of tool dig-in",
+            "B": "Automatic thread pitch",
+            "C": "Lower chuck RPM",
+            "D": "Cleaner parting cut"
+          },
+          "correct": "A",
+          "why": "Alters effective clearance and rake geometry."
+        },
+        {
+          "id": 2,
+          "prompt": "Why is a 4-jaw independent chuck preferred over a 3-jaw chuck for precision concentric or eccentric work?",
+          "choices": {
+            "A": "Each jaw adjusts independently to dial out runout or set a deliberate offset",
+            "B": "Faster jaw swaps",
+            "C": "Needs no key",
+            "D": "Lighter spindle load"
+          },
+          "correct": "A",
+          "why": "Enables tight TIR control and offsets."
+        },
+        {
+          "id": 3,
+          "prompt": "When turning a slender shaft between chuck and live centre, what prevents bowing and chatter?",
+          "choices": {
+            "A": "Proper tailstock support (and steady rest if long), light cuts, and sharp geometry",
+            "B": "Maximum feed",
+            "C": "Removing guards",
+            "D": "Unlocking carriage"
+          },
+          "correct": "A",
+          "why": "Controls radial deflection."
+        },
+        {
+          "id": 4,
+          "prompt": "Why should you avoid pausing feed mid-pass during a tight-tolerance finishing cut?",
+          "choices": {
+            "A": "Dwell creates a step/ring mark and can work-harden alloy steels",
+            "B": "Cools the chuck",
+            "C": "Lowers power bill",
+            "D": "Fixes taper"
+          },
+          "correct": "A",
+          "why": "Preserves surface continuity and size."
+        },
+        {
+          "id": 5,
+          "prompt": "What is the safest way to check a chuck key before starting the lathe?",
+          "choices": {
+            "A": "Physically remove it from the chuck and confirm it is not resting on the bed/ways",
+            "B": "Leave it half-engaged",
+            "C": "Tie to apron",
+            "D": "Hang on tool post"
+          },
+          "correct": "A",
+          "why": "Prevents ejection and bedway damage."
+        },
+        {
+          "id": 6,
+          "prompt": "Before parting off a component, what should you check about the parting blade and setup?",
+          "choices": {
+            "A": "Square to axis, rigid overhang, adequate coolant, and workpiece securely gripped",
+            "B": "Loose tailstock",
+            "C": "High spindle speed on large OD",
+            "D": "Dull tip"
+          },
+          "correct": "A",
+          "why": "Avoids blade pinching and pull-out."
+        },
+        {
+          "id": 7,
+          "prompt": "Which gauge verifies an internal bore diameter after single-point boring when a micrometer cannot reach?",
+          "choices": {
+            "A": "Bore gauge or telescoping gauge transferred to an outside micrometer",
+            "B": "Feeler gauge",
+            "C": "Radius gauge",
+            "D": "Steel rule alone"
+          },
+          "correct": "A",
+          "why": "Provides traceable internal measurement."
+        },
+        {
+          "id": 8,
+          "prompt": "When single-point threading on a lathe, why must the leadscrew/half-nut engagement match the thread type?",
+          "choices": {
+            "A": "Mismatched engagement ruins pitch and crashes the tool into the flanks",
+            "B": "Changes material grade",
+            "C": "Reduces coolant",
+            "D": "Widens bore"
+          },
+          "correct": "A",
+          "why": "Maintains pitch synchronisation."
+        },
+        {
+          "id": 9,
+          "prompt": "What is the primary purpose of a chamfer or radius on a shaft shoulder prior to bearing assembly?",
+          "choices": {
+            "A": "Prevents stress concentration and allows the bearing inner race to seat flush",
+            "B": "Saves paint",
+            "C": "Reduces weight",
+            "D": "Stops oil leaks"
+          },
+          "correct": "A",
+          "why": "Protects both shaft and bearing race."
+        },
+        {
+          "id": 10,
+          "prompt": "After completing a lathe job, what confirms the part meets drawing intent before releasing it?",
+          "choices": {
+            "A": "Multi-point measurements against tolerances, visual/surface check, and deburred edges",
+            "B": "Eyeing the cut",
+            "C": "Checking chuck paint",
+            "D": "Weight only"
+          },
+          "correct": "A",
+          "why": "Confirms geometry, finish, and safety."
+        }
+      ]
+    },
+    {
+      "id": "u22",
+      "number": 22,
+      "code": "MEM18006",
+      "title": "Perform Precision Fitting of Engineering Components",
+      "shortCode": "M22",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is engineer's blue (Prussian blue) applied during precision scraping or taper fitting?",
+          "choices": {
+            "A": "Transfers contact marks to reveal high spots and true bearing area",
+            "B": "Locks threads permanently",
+            "C": "Cools cutting oil",
+            "D": "Prevents rust on unpainted cast iron"
+          },
+          "correct": "A",
+          "why": "Identifies actual contact geometry."
+        },
+        {
+          "id": 2,
+          "prompt": "When fitting a parallel key into a shaft and hub keyway, what is typically desired on the sides vs the top?",
+          "choices": {
+            "A": "Snug side fit with slight clearance above the key (unless a top-fit/wedge key is specified)",
+            "B": "Loose on all sides",
+            "C": "Hammered tight on top only",
+            "D": "Welded to the shaft"
+          },
+          "correct": "A",
+          "why": "Transmits torque on sides without splitting hubs."
+        },
+        {
+          "id": 3,
+          "prompt": "Why should you re-check bore roundness or shaft alignment after final cap/foot bolt torqueing?",
+          "choices": {
+            "A": "Fastener clamping loads can distort housings and shift alignment",
+            "B": "Checks paint cure",
+            "C": "Lowers lubricant viscosity",
+            "D": "Resets gauge zero"
+          },
+          "correct": "A",
+          "why": "Clamping distortion can pinch bearings."
+        },
+        {
+          "id": 4,
+          "prompt": "What is the safest way to check how well a taper shaft seats inside a mating taper bore?",
+          "choices": {
+            "A": "Lightly mark with blueing/layout dye, assemble gently without jamming, and inspect the transfer band",
+            "B": "Impact with a steel hammer",
+            "C": "Measure with a tape rule",
+            "D": "Heat to cherry red"
+          },
+          "correct": "A",
+          "why": "Shows true contact without seizing."
+        },
+        {
+          "id": 5,
+          "prompt": "When using a hand reamer to finish a precision hole, how should you turn it?",
+          "choices": {
+            "A": "Steadily clockwise with appropriate cutting fluid—never reverse-turn, which can snag and dull edges",
+            "B": "Back-and-forth like a saw",
+            "C": "Counter-clockwise",
+            "D": "In a high-RPM drill"
+          },
+          "correct": "A",
+          "why": "Prevents flute chipping and oversize holes."
+        },
+        {
+          "id": 6,
+          "prompt": "What does a 'transition fit' mean compared to a pure clearance fit?",
+          "choices": {
+            "A": "Depending on actual tolerances, parts may end up with slight clearance or light interference",
+            "B": "Always loose by 5 mm",
+            "C": "Requires welding",
+            "D": "Only for plastics"
+          },
+          "correct": "A",
+          "why": "Spanstraddles zero allowance."
+        },
+        {
+          "id": 7,
+          "prompt": "Before pressing a bearing onto a shaft, what should you confirm about the shaft shoulder?",
+          "choices": {
+            "A": "Clean, burr-free, square to the axis, and undercut/fillet matches the bearing corner radius",
+            "B": "Coated in heavy grease",
+            "C": "Knurled for grip",
+            "D": "Chamfered to 45° × 10 mm"
+          },
+          "correct": "A",
+          "why": "Ensures flush seating without stress risers."
+        },
+        {
+          "id": 8,
+          "prompt": "Why use feeler gauges or a DTI to verify bearing endplay/preload after assembly?",
+          "choices": {
+            "A": "Confirms axial movement or clamping tension sits inside the manufacturer's operating window",
+            "B": "Measures motor kW",
+            "C": "Replaces torque specs",
+            "D": "Checks oil colour"
+          },
+          "correct": "A",
+          "why": "Prevents thermal binding or looseness."
+        },
+        {
+          "id": 9,
+          "prompt": "If a dowel pin feels unusually tight halfway into a reamed pair of holes, what should you do?",
+          "choices": {
+            "A": "Stop, withdraw if possible, and check hole alignment, burrs, and pin size—never force to shear",
+            "B": "Use a heavier hammer",
+            "C": "Grind down the pin with a bench grinder",
+            "D": "Heat the pin white-hot"
+          },
+          "correct": "A",
+          "why": "Avoids galling and misalignment damage."
+        },
+        {
+          "id": 10,
+          "prompt": "What is the best practice if a scraped mating face still shows rocking or uneven contact?",
+          "choices": {
+            "A": "Re-check flatness/datum reference and continue controlled spotting/scraping rather than over-torquing to pull it flat",
+            "B": "Add extra gasket stack",
+            "C": "Ignore until commissioning",
+            "D": "File the bolt heads"
+          },
+          "correct": "A",
+          "why": "Prevents warpage and joint leakage."
+        }
+      ]
+    },
+    {
+      "id": "u23",
+      "number": 23,
+      "code": "MEM18005",
+      "title": "Perform Fault Diagnosis, Installation and Removal of Bearings",
+      "shortCode": "M23",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What failure mode is most likely when a bearing shows evenly spaced grooves ('fluting') across the raceways?",
+          "choices": {
+            "A": "Electrical passage/arcing through the bearing",
+            "B": "Over-tightened circlip",
+            "C": "Low ambient humidity",
+            "D": "Incorrect shaft chamfer"
+          },
+          "correct": "A",
+          "why": "EDM/arcing creates washboard fluting."
+        },
+        {
+          "id": 2,
+          "prompt": "When pressing a bearing onto a rotating shaft with an interference fit, which ring should receive the mounting force?",
+          "choices": {
+            "A": "The inner ring",
+            "B": "The outer ring",
+            "C": "The stamped shield",
+            "D": "The cage rivets"
+          },
+          "correct": "A",
+          "why": "Protects rolling elements from brinelling."
+        },
+        {
+          "id": 3,
+          "prompt": "Why should you avoid heating a standard grease-packed sealed bearing above roughly 110°C in an induction heater?",
+          "choices": {
+            "A": "High heat degrades seals, can boil out grease, and risks tempering raceway hardness",
+            "B": "Makes steel magnetic permanently",
+            "C": "Shrinks the shaft",
+            "D": "Removes part numbers"
+          },
+          "correct": "A",
+          "why": "Preserves seal integrity and steel hardness."
+        },
+        {
+          "id": 4,
+          "prompt": "What does reddish-brown fretting powder on a bearing seat usually indicate?",
+          "choices": {
+            "A": "Micro-movement from an overly loose fit or insufficient clamping",
+            "B": "Correct C3 clearance",
+            "C": "Over-cooling",
+            "D": "Clean synthetic oil"
+          },
+          "correct": "A",
+          "why": "Signals relative motion at the interface."
+        },
+        {
+          "id": 5,
+          "prompt": "Before fitting a replacement bearing on a shaft, why must you check the fillet radius at the shoulder?",
+          "choices": {
+            "A": "An oversized fillet prevents the inner ring from seating flush against the shoulder",
+            "B": "Reduces grease capacity",
+            "C": "Lowers RPM",
+            "D": "Changes thread pitch"
+          },
+          "correct": "A",
+          "why": "Avoids cocked mounting and edge loading."
+        },
+        {
+          "id": 6,
+          "prompt": "What is 'false brinelling' compared to true fatigue spalling?",
+          "choices": {
+            "A": "Wear indentations caused by vibration/oscillation while stationary, without flaking debris",
+            "B": "Cracked outer housing",
+            "C": "Melted brass cage",
+            "D": "Rust from storage"
+          },
+          "correct": "A",
+          "why": "Indicates external vibration exposure."
+        },
+        {
+          "id": 7,
+          "prompt": "When using a bearing puller on a shaft assembly, what prevents damaging the adjacent journal?",
+          "choices": {
+            "A": "Protecting shaft centres/ends and positioning jaws/separators cleanly on the inner ring",
+            "B": "Hammering the puller screw",
+            "C": "Oiling the jaws only",
+            "D": "Removing the keyway"
+          },
+          "correct": "A",
+          "why": "Keeps extraction force axial and clean."
+        },
+        {
+          "id": 8,
+          "prompt": "Why might a bearing specify C3 internal clearance instead of standard CN?",
+          "choices": {
+            "A": "Tighter interference fits or higher thermal gradients reduce operating clearance",
+            "B": "Cheaper steel",
+            "C": "Easier to weld",
+            "D": "Stops oil leaks"
+          },
+          "correct": "A",
+          "why": "Maintains working clearance after mounting."
+        },
+        {
+          "id": 9,
+          "prompt": "What happens if you pack a high-speed ball bearing 100% full of grease?",
+          "choices": {
+            "A": "Churning raises operating temperature, breaks down grease, and can push out seals",
+            "B": "Doubles bearing life",
+            "C": "Eliminates noise",
+            "D": "Lowers torque"
+          },
+          "correct": "A",
+          "why": "Over-greasing causes thermal runaway."
+        },
+        {
+          "id": 10,
+          "prompt": "After reassembling a bearing housing and restoring power, what confirms a successful repair?",
+          "choices": {
+            "A": "Smooth quiet rotation, intact guarding, no abnormal vibration, and stabilised temperature",
+            "B": "Shiny paint",
+            "C": "Tightest possible locknut",
+            "D": "Zero grease purge"
+          },
+          "correct": "A",
+          "why": "Verifies mechanical and thermal health."
+        }
+      ]
+    },
+    {
+      "id": "u24",
+      "number": 24,
+      "code": "MEM18007",
+      "title": "Maintain and Repair Mechanical Drives and Mechanical Transmission Assemblies",
+      "shortCode": "M24",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why should V-belts on a multi-groove drive normally be replaced as a matched set?",
+          "choices": {
+            "A": "Uneven lengths make one belt carry disproportionate load, causing rapid slip and failure",
+            "B": "Different colours clash",
+            "C": "Reduces pulley width",
+            "D": "Lowers motor voltage"
+          },
+          "correct": "A",
+          "why": "Equalises tension across all grooves."
+        },
+        {
+          "id": 2,
+          "prompt": "What does 'hooking' on roller-chain sprocket teeth indicate?",
+          "choices": {
+            "A": "Wear from chain elongation/pitch mismatch that requires sprocket replacement as well",
+            "B": "Proper break-in",
+            "C": "Excess grease",
+            "D": "Correct alignment"
+          },
+          "correct": "A",
+          "why": "Prevents rapid wear on new chain."
+        },
+        {
+          "id": 3,
+          "prompt": "Before checking shaft coupling alignment on a foot-mounted motor, what should you confirm about the feet?",
+          "choices": {
+            "A": "Zero 'soft foot' (all four feet sit flat on shims without rocking when bolted)",
+            "B": "Painted gloss black",
+            "C": "Removed locknuts",
+            "D": "Unplugged fan cowl"
+          },
+          "correct": "A",
+          "why": "Prevents frame distortion during moves."
+        },
+        {
+          "id": 4,
+          "prompt": "Why is over-tensioning a belt or chain drive harmful even if there is zero slip?",
+          "choices": {
+            "A": "Overloads bearings and can deflect or fatigue shafts",
+            "B": "Increases efficiency indefinitely",
+            "C": "Stops noise permanently",
+            "D": "Cools the gearbox"
+          },
+          "correct": "A",
+          "why": "Excessive radial force shortens asset life."
+        },
+        {
+          "id": 5,
+          "prompt": "When setting gear backlash in a gearbox rebuild, what are you verifying?",
+          "choices": {
+            "A": "Slight controlled clearance between mating teeth to allow oil film and thermal expansion",
+            "B": "Zero gap with interference",
+            "C": "Loose bolts",
+            "D": "Dry teeth"
+          },
+          "correct": "A",
+          "why": "Prevents binding and flank scoring."
+        },
+        {
+          "id": 6,
+          "prompt": "What is the safest sequence when adjusting a spring-applied mechanical brake assembly?",
+          "choices": {
+            "A": "Isolate power, block/support the load, relieve spring tension per manual, adjust, and test",
+            "B": "Back off bolts while running",
+            "C": "Remove guards permanently",
+            "D": "Grease friction pads"
+          },
+          "correct": "A",
+          "why": "Controls stored spring and gravity hazards."
+        },
+        {
+          "id": 7,
+          "prompt": "Why re-check belt tension after the first few hours of operation?",
+          "choices": {
+            "A": "Initial seating and bedding-in reduce span tension",
+            "B": "Motor shrinks",
+            "C": "Coolant evaporates",
+            "D": "Pulleys widen"
+          },
+          "correct": "A",
+          "why": "Stops early slip and glazing."
+        },
+        {
+          "id": 8,
+          "prompt": "Which defect on an elastomeric jaw-coupling spider calls for immediate replacement?",
+          "choices": {
+            "A": "Cracking, hardening, chunking, or compression set allowing metal-to-metal contact",
+            "B": "Light dust",
+            "C": "Factory moulding line",
+            "D": "New colour"
+          },
+          "correct": "A",
+          "why": "Prevents shock damage and hub wear."
+        },
+        {
+          "id": 9,
+          "prompt": "When checking pulley coplanarity with a straightedge, what are you looking for?",
+          "choices": {
+            "A": "Parallelism and offset alignment so belts track straight without edge wear",
+            "B": "Belt hardness",
+            "C": "Motor RPM",
+            "D": "Bearing C-rating"
+          },
+          "correct": "A",
+          "why": "Reduces angular and axial belt stress."
+        },
+        {
+          "id": 10,
+          "prompt": "What must be completed before removing your personal lockout lock after a drive repair?",
+          "choices": {
+            "A": "Guards reinstalled/secured, tools cleared, area safe, and commissioning checks ready",
+            "B": "Quick visual glance from doorway",
+            "C": "Leaving one bolt loose",
+            "D": "Turning on breaker first"
+          },
+          "correct": "A",
+          "why": "Enforces positive guarding and safety."
+        }
+      ]
+    },
+    {
+      "id": "u25",
+      "number": 25,
+      "code": "MEM18009",
+      "title": "Perform Precision Levelling and Alignment of Machines and Engineering Components",
+      "shortCode": "M25",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is 'soft foot' on a foot-mounted motor or gearbox?",
+          "choices": {
+            "A": "One or more feet not sitting coplanar/flush on the baseplate, causing frame distortion when bolted down",
+            "B": "Over-lubricated bearings",
+            "C": "Low supply voltage",
+            "D": "Worn coupling keyway"
+          },
+          "correct": "A",
+          "why": "Causes housing distortion and alignment shift."
+        },
+        {
+          "id": 2,
+          "prompt": "Why should you re-check shaft alignment after bolting up suction and discharge piping on a pump?",
+          "choices": {
+            "A": "Pipe strain can pull the casing and shift the shaft relative to the driver",
+            "B": "Flanges cure epoxy",
+            "C": "Lowers motor RPM",
+            "D": "Resets laser batteries"
+          },
+          "correct": "A",
+          "why": "Pipe stress is a top cause of seal/bearing failure."
+        },
+        {
+          "id": 3,
+          "prompt": "Why are pre-cut stainless shims preferred over stacking multiple thin foil offcuts?",
+          "choices": {
+            "A": "Better flatness, corrosion resistance, and fewer compressible interfaces under bolt load",
+            "B": "Easier to cut with scissors",
+            "C": "Higher electrical resistance",
+            "D": "Lighter weight"
+          },
+          "correct": "A",
+          "why": "Prevents shim creep and settling."
+        },
+        {
+          "id": 4,
+          "prompt": "In a reverse dial-indicator alignment setup, what must you account for on long spans?",
+          "choices": {
+            "A": "Indicator bar sag (gravity droop) so readings aren't misread as misalignment",
+            "B": "Paint thickness",
+            "C": "Ambient humidity",
+            "D": "Bearing C-rating"
+          },
+          "correct": "A",
+          "why": "Avoids false offset calculations."
+        },
+        {
+          "id": 5,
+          "prompt": "What is the difference between parallel (offset) misalignment and angular misalignment?",
+          "choices": {
+            "A": "Parallel shifts centrelines laterally while staying parallel; angular tilts the axes at an angle to each other",
+            "B": "Parallel only happens on belts",
+            "C": "Angular has zero effect on seals",
+            "D": "No difference"
+          },
+          "correct": "A",
+          "why": "Dictates vertical/horizontal shim and move math."
+        },
+        {
+          "id": 6,
+          "prompt": "Before making vertical shim corrections under a motor, what should you check first?",
+          "choices": {
+            "A": "Confirm anchor bolts are accessible, load is safely supported/jacked if needed, and soft foot is resolved",
+            "B": "Remove coupling guard bolts permanently",
+            "C": "Drain gearbox oil",
+            "D": "Increase VFD frequency"
+          },
+          "correct": "A",
+          "why": "Protects hands and maintains datum."
+        },
+        {
+          "id": 7,
+          "prompt": "Why do some high-temperature turbines or pumps specify a 'cold alignment offset'?",
+          "choices": {
+            "A": "Thermal expansion moves shaft centrelines into true alignment at operating temperature",
+            "B": "Cools the coupling",
+            "C": "Prevents rust on bolts",
+            "D": "Reduces vibration at startup"
+          },
+          "correct": "A",
+          "why": "Compensates for differential thermal growth."
+        },
+        {
+          "id": 8,
+          "prompt": "When tightening baseplate hold-down bolts after final alignment, how should you proceed?",
+          "choices": {
+            "A": "Torque in stages/cross-pattern while watching alignment readings for any shift",
+            "B": "Impact one bolt to max first",
+            "C": "Leave loose for vibration",
+            "D": "Remove shims halfway"
+          },
+          "correct": "A",
+          "why": "Confirms final moves hold within tolerance."
+        },
+        {
+          "id": 9,
+          "prompt": "Which check helps confirm a heavy skid or machine bed is not twisted on its foundation?",
+          "choices": {
+            "A": "Diagonal/corner precision level readings across reference pads before and after anchoring",
+            "B": "Checking motor nameplate amps",
+            "C": "Measuring belt pitch",
+            "D": "Swapping grease guns"
+          },
+          "correct": "A",
+          "why": "Detects foundation/grout twist."
+        },
+        {
+          "id": 10,
+          "prompt": "What belongs on a final alignment handover record?",
+          "choices": {
+            "A": "Asset ID, before/after vertical & horizontal values, shim changes, tolerances, pipe-check status, and date",
+            "B": "'Aligned OK' only",
+            "C": "Photo of laser case",
+            "D": "Next shift's lunch order"
+          },
+          "correct": "A",
+          "why": "Provides baseline for CBM and audits."
+        }
+      ]
+    },
+    {
+      "id": "u26",
+      "number": 26,
+      "code": "MEM10006",
+      "title": "Install Machine/Plant",
+      "shortCode": "M26",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Before lifting a machine skid with a crane or forklift, what is the first check on the load itself?",
+          "choices": {
+            "A": "Confirming rated mass, centre of gravity, approved lifting points, and sling WLL/angles",
+            "B": "Painting the guard",
+            "C": "Filling oil to max",
+            "D": "Removing nameplates"
+          },
+          "correct": "A",
+          "why": "Prevents rigging overload and tipping."
+        },
+        {
+          "id": 2,
+          "prompt": "Why use taglines when positioning suspended plant into a tight bay?",
+          "choices": {
+            "A": "Controls rotation and swing from a safe standoff distance without hands on the load",
+            "B": "Increases crane WLL",
+            "C": "Levels the slab",
+            "D": "Grounds static electricity"
+          },
+          "correct": "A",
+          "why": "Keeps workers clear of crush zones."
+        },
+        {
+          "id": 3,
+          "prompt": "What is the risk of tightening foundation anchor bolts before checking baseplate level and soft foot?",
+          "choices": {
+            "A": "Can twist the frame, induce bearing preload/binding, and crack grout or castings",
+            "B": "Improves paint adhesion",
+            "C": "Lowers motor RPM",
+            "D": "Eliminates shims"
+          },
+          "correct": "A",
+          "why": "Locks in structural stress."
+        },
+        {
+          "id": 4,
+          "prompt": "Why verify motor rotation direction before fitting drive belts or coupling elements where practical?",
+          "choices": {
+            "A": "Prevents reverse-rotation damage to pumps, fans, gearboxes, or threaded components",
+            "B": "Saves grease",
+            "C": "Warms the oil",
+            "D": "Tests E-stop lamps"
+          },
+          "correct": "A",
+          "why": "Protects directional rotating plant."
+        },
+        {
+          "id": 5,
+          "prompt": "What is the purpose of non-shrink machinery grout beneath a levelled baseplate?",
+          "choices": {
+            "A": "Transfers static and dynamic loads evenly across the foundation without voids",
+            "B": "Acts as a gasket for oil leaks",
+            "C": "Allows easy daily disassembly",
+            "D": "Replaces anchor bolts"
+          },
+          "correct": "A",
+          "why": "Provides full bearing support."
+        },
+        {
+          "id": 6,
+          "prompt": "Before connecting pneumatic or hydraulic supply lines during plant installation, what must be confirmed?",
+          "choices": {
+            "A": "Line cleanliness, correct pressure rating, matching fittings, and upstream isolation/depressurisation",
+            "B": "Bright hose colour",
+            "C": "Maximum compressor RPM",
+            "D": "Open relief valves"
+          },
+          "correct": "A",
+          "why": "Prevents contamination and stored-energy incidents."
+        },
+        {
+          "id": 7,
+          "prompt": "When calculating effective sling capacity on a multi-leg bridle, what factor reduces rating?",
+          "choices": {
+            "A": "Wider included/spread angles increase tension per leg",
+            "B": "Cooler ambient air",
+            "C": "Shorter hook throat",
+            "D": "Galvanised finish"
+          },
+          "correct": "A",
+          "why": "Horizontal load components rise with angle."
+        },
+        {
+          "id": 8,
+          "prompt": "Which document governs high-risk site controls, exclusion zones, and step-by-step hazards for an installation?",
+          "choices": {
+            "A": "Safe Work Method Statement (SWMS) / JSA and applicable site permits",
+            "B": "Spare-parts invoice",
+            "C": "Shift roster",
+            "D": "Warranty card"
+          },
+          "correct": "A",
+          "why": "Establishes legal and site risk controls."
+        },
+        {
+          "id": 9,
+          "prompt": "During dry/cold commissioning checks on newly installed plant, what should you verify before full production?",
+          "choices": {
+            "A": "Guarding and safety interlocks, emergency stops, fastener torque marks, leaks, and baseline noise/heat",
+            "B": "Canteen menu",
+            "C": "Operator badge photos",
+            "D": "Pallet wrap"
+          },
+          "correct": "A",
+          "why": "Confirms safe, reliable handover."
+        },
+        {
+          "id": 10,
+          "prompt": "What should be recorded in the installation handover pack?",
+          "choices": {
+            "A": "Asset ID, datum/level & alignment readings, anchor/grout notes, utility test results, open defects, and sign-off",
+            "B": "'Installed OK'",
+            "C": "Rough sketch on a rag",
+            "D": "Verbal nod only"
+          },
+          "correct": "A",
+          "why": "Creates traceable commissioning evidence."
+        }
+      ]
+    },
+    {
+      "id": "u27",
+      "number": 27,
+      "code": "MEM18018",
+      "title": "Maintain Pneumatic System Components",
+      "shortCode": "M27",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is closing a manual pneumatic ball valve alone often insufficient before working on a cylinder?",
+          "choices": {
+            "A": "Compressed air can remain trapped downstream, and non-exhausting valves do not vent the circuit",
+            "B": "Air freezes inside fittings",
+            "C": "Ball valves reverse polarity",
+            "D": "Pressure gauges stop working"
+          },
+          "correct": "A",
+          "why": "Stored air can actuate cylinders unexpectedly."
+        },
+        {
+          "id": 2,
+          "prompt": "What is the most common cause of sluggish, jerky 'stick-slip' cylinder motion after months of service?",
+          "choices": {
+            "A": "Moisture/contaminant buildup, depleted seal lubrication, or worn rod/piston seals",
+            "B": "Excessively clean dry air",
+            "C": "Oversized muffler",
+            "D": "High ambient lighting"
+          },
+          "correct": "A",
+          "why": "Increases breakaway friction."
+        },
+        {
+          "id": 3,
+          "prompt": "Why should you inspect and clean pneumatic exhaust silencers/mufflers during fault-finding?",
+          "choices": {
+            "A": "Clogged silencers create backpressure that slows return strokes and causes erratic valve shifting",
+            "B": "They store backup air",
+            "C": "They lower compressor voltage",
+            "D": "They replace flow controls"
+          },
+          "correct": "A",
+          "why": "Restricts exhaust air escape."
+        },
+        {
+          "id": 4,
+          "prompt": "On a standard double-acting cylinder, which flow-control arrangement is most commonly used for smooth speed control?",
+          "choices": {
+            "A": "Meter-out (restricting exhaust air) to cushion against load overrun",
+            "B": "Blocking both ports completely",
+            "C": "Removing the breather",
+            "D": "Running on regulator bleed only"
+          },
+          "correct": "A",
+          "why": "Maintains backpressure stability."
+        },
+        {
+          "id": 5,
+          "prompt": "When cutting nylon or polyurethane pneumatic tubing for a push-to-connect fitting, what matters most?",
+          "choices": {
+            "A": "A clean, square cut free of burrs/ovality, pushed fully past the collet seal",
+            "B": "A 45° angle cut",
+            "C": "Coating the OD in heavy grease",
+            "D": "Heating with a torch"
+          },
+          "correct": "A",
+          "why": "Prevents leaks and blow-outs."
+        },
+        {
+          "id": 6,
+          "prompt": "What does air escaping continuously from a cylinder's opposite port while under pressure indicate?",
+          "choices": {
+            "A": "Internal piston seal wear/bypass",
+            "B": "Proper cushioning",
+            "C": "Correct regulator lock",
+            "D": "Healthy FRL drain"
+          },
+          "correct": "A",
+          "why": "Signals cross-port leakage."
+        },
+        {
+          "id": 7,
+          "prompt": "Why use PTFE tape or thread sealant carefully on pneumatic threaded ports?",
+          "choices": {
+            "A": "Excess tape/fragments can break off and jam spool valves, orifices, or check balls",
+            "B": "Makes threads magnetic",
+            "C": "Lowers air temperature",
+            "D": "Replaces O-rings"
+          },
+          "correct": "A",
+          "why": "Contamination causes valve stiction."
+        },
+        {
+          "id": 8,
+          "prompt": "What is a key difference between a particulate filter and a coalescing filter in an FRL?",
+          "choices": {
+            "A": "Coalescing filters remove fine oil aerosols and sub-micron mist in addition to droplets/particulates",
+            "B": "Coalescing filters increase line pressure",
+            "C": "Particulate filters add grease",
+            "D": "No difference"
+          },
+          "correct": "A",
+          "why": "Protects sensitive instruments and valves."
+        },
+        {
+          "id": 9,
+          "prompt": "Before removing a pneumatic pressure gauge or regulator assembly from a manifold, what must you do?",
+          "choices": {
+            "A": "Isolate supply, vent trapped pressure to zero, and relieve spring adjustment where applicable",
+            "B": "Unscrew while live to test thread drag",
+            "C": "Tap with a wrench",
+            "D": "Bridge the exhaust port"
+          },
+          "correct": "A",
+          "why": "Prevents ejection and damage."
+        },
+        {
+          "id": 10,
+          "prompt": "After replacing a 5/2 directional control valve and restoring air, what should you verify before handover?",
+          "choices": {
+            "A": "Zero audible/spray leaks, correct actuator direction and end-of-stroke cushioning, intact guarding, and set pressure",
+            "B": "Loudest possible exhaust pop",
+            "C": "Unlocked regulator knob",
+            "D": "Bypassed E-stop"
+          },
+          "correct": "A",
+          "why": "Confirms safe, repeatable cycling."
+        }
+      ]
+    },
+    {
+      "id": "u28",
+      "number": 28,
+      "code": "MEM18020",
+      "title": "Maintain Hydraulic System Components",
+      "shortCode": "M28",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is shutting off the electric motor on a hydraulic power pack not enough before opening a manifold?",
+          "choices": {
+            "A": "Accumulators, check valves, and suspended loads can hold high pressure in trapped lines",
+            "B": "Hydraulic oil stays conductive",
+            "C": "Gauges freeze at zero",
+            "D": "Return lines reverse flow"
+          },
+          "correct": "A",
+          "why": "Stored energy causes injection/whip hazards."
+        },
+        {
+          "id": 2,
+          "prompt": "What is the safest way to locate a suspected high-pressure pinhole leak on a hydraulic hose?",
+          "choices": {
+            "A": "Hold a piece of cardboard/wood at a safe distance (or depressurise and inspect)—never use bare hands",
+            "B": "Feel along the braid with a gloved finger",
+            "C": "Increase pump relief pressure",
+            "D": "Wrap in electrical tape"
+          },
+          "correct": "A",
+          "why": "Prevents fluid-injection trauma."
+        },
+        {
+          "id": 3,
+          "prompt": "What symptom strongly suggests pump cavitation on a hydraulic suction line?",
+          "choices": {
+            "A": "Harsh rattling/gravelly noise, aeration/foaming, pressure fluctuation, and pitting damage",
+            "B": "Lower oil temperature",
+            "C": "Quieter relief valve",
+            "D": "Clean filter differential"
+          },
+          "correct": "A",
+          "why": "Vapour bubble collapse erodes internals."
+        },
+        {
+          "id": 4,
+          "prompt": "Why should you cap or plug open hydraulic ports and hose ends immediately after disconnection?",
+          "choices": {
+            "A": "Prevents abrasive dirt, moisture, and lint from entering precision spools, pumps, and check valves",
+            "B": "Keeps oil warm",
+            "C": "Stops thread rust only",
+            "D": "Lowers tank level"
+          },
+          "correct": "A",
+          "why": "Controls particulate contamination."
+        },
+        {
+          "id": 5,
+          "prompt": "What does a milky or cloudy appearance in a hydraulic reservoir sight glass usually indicate?",
+          "choices": {
+            "A": "Water contamination or severe air entrainment/emulsification",
+            "B": "Synthetic fire-resistant dye",
+            "C": "Over-filtered oil",
+            "D": "Correct viscosity index"
+          },
+          "correct": "A",
+          "why": "Degrades lubrication and causes corrosion."
+        },
+        {
+          "id": 6,
+          "prompt": "Before adjusting a system relief valve during commissioning, what must you confirm?",
+          "choices": {
+            "A": "Accurate pressure gauge connected at the test port, safe circuit limits, and manufacturer procedure",
+            "B": "Closed return isolation valve",
+            "C": "Disconnected E-stop",
+            "D": "Cold-soaked oil only"
+          },
+          "correct": "A",
+          "why": "Prevents over-pressurisation."
+        },
+        {
+          "id": 7,
+          "prompt": "Why use line/flare wrenches instead of open-end spanners on hydraulic tube nuts?",
+          "choices": {
+            "A": "Wraps more flats to reduce rounding and slipping on tight fittings",
+            "B": "Measures flow rate",
+            "C": "Bleeds air automatically",
+            "D": "Replaces O-rings"
+          },
+          "correct": "A",
+          "why": "Protects hex corners under high torque."
+        },
+        {
+          "id": 8,
+          "prompt": "If a double-acting hydraulic cylinder drifts under load when the directional valve is centred, what is a likely cause?",
+          "choices": {
+            "A": "Internal piston-seal bypass or leaking load-holding/check valve",
+            "B": "Clean breather cap",
+            "C": "Excess cooling fan airflow",
+            "D": "Low ambient noise"
+          },
+          "correct": "A",
+          "why": "Indicates internal or check leakage."
+        },
+        {
+          "id": 9,
+          "prompt": "What happens if a hydraulic hose is installed with a twist along its length?",
+          "choices": {
+            "A": "Pressurisation can untwist the hose, loosening fittings, abrading covers, and causing early burst failure",
+            "B": "Improves laminar flow",
+            "C": "Lowers pressure drop",
+            "D": "Extends warranty"
+          },
+          "correct": "A",
+          "why": "Compromises braid integrity."
+        },
+        {
+          "id": 10,
+          "prompt": "What should be verified during step-up commissioning after replacing a hydraulic pump or valve?",
+          "choices": {
+            "A": "Pump rotation direction, gauge pressure/relief setting, zero external leaks, smooth stroke, and guarding",
+            "B": "Maximum relief lock-out",
+            "C": "Unbolted mounting feet",
+            "D": "Bypassed filtration"
+          },
+          "correct": "A",
+          "why": "Confirms safe, rated operation."
+        }
+      ]
+    }
+  ]
+}
